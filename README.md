@@ -233,5 +233,5 @@ El proyecto genera automáticamente:
 ---
 
 # Autor
-
+**Ismael Contelles**
 Proyecto desarrollado para prácticas ASIR / Bootcamp Full Stack.
