@@ -1,0 +1,1001 @@
+hostname,ip,mac,department,operating_system,ram_gb,cpu_cores
+srv-0001,10.103.251.210,70:f9:8f:da:f9:fe,Redes,Debian,8,16
+srv-0002,192.168.123.230,e6:e2:77:cf:09:69,Redes,Rocky Linux,8,4
+srv-0003,10.204.42.140,a4:50:16:d3:f5:fb,Ciberseguridad,Rocky Linux,16,16
+srv-0004,172.22.85.211,54:6b:a0:f9:8d:f8,Sistemas,Windows Server,32,16
+srv-0005,10.66.244.16,1e:39:f0:f2:ad:ff,Sistemas,Windows Server,32,16
+srv-0006,172.30.144.97,34:4a:86:0d:f1:8a,Redes,AlmaLinux,2,2
+srv-0007,172.28.150.117,1c:f7:fa:22:aa:76,Soporte,Ubuntu Server,8,2
+srv-0008,172.25.124.237,2e:71:a3:39:f4:fe,Finanzas,Windows Server,32,2
+srv-0009,10.197.30.188,3c:0a:c3:26:e2:1b,Sistemas,Windows Server,16,8
+srv-0010,192.168.92.9,2c:c9:c7:a8:28:84,Finanzas,Windows Server,2,16
+srv-0011,192.168.111.199,c0:4e:8b:80:3f:7b,Finanzas,Ubuntu Server,16,4
+srv-0012,172.22.29.4,f4:31:b3:eb:80:0c,Soporte,Windows Server,16,16
+srv-0013,172.30.78.241,40:9c:5c:db:db:67,Redes,Rocky Linux,8,4
+srv-0014,192.168.207.143,ac:32:a7:90:14:92,Ciberseguridad,Rocky Linux,8,16
+srv-0015,192.168.126.11,98:2a:bc:5e:67:d8,Ciberseguridad,Ubuntu Server,64,4
+srv-0016,192.168.48.126,d4:04:29:33:6b:f8,Soporte,Debian,64,8
+srv-0017,192.168.236.182,ca:97:e1:9e:3a:fd,Redes,AlmaLinux,8,4
+srv-0018,192.168.117.225,de:c6:7e:91:23:34,Sistemas,Rocky Linux,8,4
+srv-0019,10.223.16.220,54:dd:fd:fa:83:f4,Finanzas,Rocky Linux,16,8
+srv-0020,192.168.181.198,88:65:ee:fb:95:fc,Sistemas,Windows Server,4,2
+srv-0021,192.168.14.14,82:57:b3:88:58:a7,Redes,Ubuntu Server,16,8
+srv-0022,10.115.47.133,d4:96:53:eb:25:5d,Sistemas,Debian,4,4
+srv-0023,10.104.156.153,16:aa:3c:3e:82:16,Ciberseguridad,Debian,4,4
+srv-0024,10.149.57.202,1e:27:0e:b7:08:f5,Finanzas,Rocky Linux,64,4
+srv-0025,10.64.179.53,88:70:55:c7:f2:37,Redes,Rocky Linux,64,4
+srv-0026,192.168.109.4,ca:66:12:bf:a1:3d,Desarrollo,AlmaLinux,16,16
+srv-0027,10.47.61.247,32:86:fc:95:5a:1b,Redes,Rocky Linux,2,4
+srv-0028,172.31.223.23,78:85:5a:2e:54:76,Sistemas,Ubuntu Server,8,4
+srv-0029,10.204.207.244,b4:5e:a9:3f:c2:fd,Ciberseguridad,Rocky Linux,8,8
+srv-0030,172.30.115.102,ac:1b:9d:11:10:2b,Finanzas,Debian,32,8
+srv-0031,172.24.23.118,22:bb:48:5e:9f:f5,Redes,Ubuntu Server,16,16
+srv-0032,192.168.209.141,82:d5:b0:6f:73:2f,Soporte,AlmaLinux,8,8
+srv-0033,10.156.146.51,36:1f:60:0c:00:27,Finanzas,AlmaLinux,64,8
+srv-0034,192.168.44.57,76:c0:1e:4f:14:57,Soporte,Rocky Linux,64,4
+srv-0035,10.155.162.5,2a:18:0d:b6:cc:63,Soporte,Rocky Linux,8,2
+srv-0036,192.168.74.116,2c:c8:87:36:b2:55,Redes,AlmaLinux,16,4
+srv-0037,172.29.201.240,8a:ba:8a:ee:7d:58,Ciberseguridad,Rocky Linux,64,4
+srv-0038,10.243.191.47,38:01:dc:6d:a6:60,Soporte,Debian,8,8
+srv-0039,192.168.205.224,2c:ee:66:aa:06:f4,Desarrollo,AlmaLinux,64,2
+srv-0040,172.20.106.176,4c:3b:a3:66:06:f8,Ciberseguridad,AlmaLinux,4,8
+srv-0041,192.168.62.242,e0:72:10:d4:f2:26,Desarrollo,Windows Server,8,2
+srv-0042,192.168.236.118,cc:32:e1:b2:ee:07,Sistemas,AlmaLinux,64,16
+srv-0043,172.17.44.241,e0:52:9c:4e:c7:77,Sistemas,Debian,4,16
+srv-0044,192.168.187.89,e8:20:15:4f:b1:14,Soporte,Ubuntu Server,4,4
+srv-0045,10.188.75.234,4e:f7:26:9b:b1:64,Desarrollo,Debian,16,16
+srv-0046,172.21.18.206,8a:41:1a:8d:8d:6f,Desarrollo,Windows Server,32,4
+srv-0047,10.162.117.89,ea:cc:13:07:40:77,Desarrollo,Windows Server,4,16
+srv-0048,192.168.65.204,66:74:3c:20:77:85,Sistemas,AlmaLinux,4,4
+srv-0049,192.168.130.43,d4:2b:67:10:ab:2c,Sistemas,Rocky Linux,64,4
+srv-0050,192.168.249.95,2a:c1:10:7a:18:84,Sistemas,Rocky Linux,4,4
+srv-0051,10.139.0.119,0a:e1:69:5b:56:02,Sistemas,Windows Server,64,8
+srv-0052,172.19.0.0,fa:9a:a7:08:1b:fd,Redes,Rocky Linux,8,2
+srv-0053,192.168.178.253,4a:f2:0d:4a:10:16,Soporte,Ubuntu Server,64,4
+srv-0054,172.21.128.148,6e:39:4c:8b:a3:de,Soporte,Rocky Linux,8,16
+srv-0055,10.190.192.123,ae:f8:fd:ec:83:a7,Redes,Debian,2,4
+srv-0056,172.26.8.166,84:27:2f:dc:6f:f9,Redes,Ubuntu Server,16,2
+srv-0057,172.18.31.230,24:7d:f4:a7:46:5d,Desarrollo,Debian,64,16
+srv-0058,172.22.196.144,24:24:79:53:08:ab,Sistemas,Ubuntu Server,32,4
+srv-0059,172.22.12.116,32:2b:d3:62:f0:67,Soporte,AlmaLinux,4,16
+srv-0060,192.168.187.143,44:06:25:85:27:de,Soporte,Windows Server,32,4
+srv-0061,172.16.176.79,6a:e7:de:aa:57:6f,Soporte,Rocky Linux,8,16
+srv-0062,172.26.42.190,e2:75:9b:a0:db:7d,Soporte,Windows Server,8,8
+srv-0063,192.168.234.186,b6:f3:1e:04:ff:5d,Ciberseguridad,Debian,4,8
+srv-0064,10.227.184.109,32:f7:f5:85:2a:33,Sistemas,Ubuntu Server,64,16
+srv-0065,192.168.168.240,c8:45:73:ca:fe:db,Sistemas,Ubuntu Server,32,2
+srv-0066,172.21.126.218,06:cb:f3:cf:74:0e,Ciberseguridad,Debian,64,16
+srv-0067,172.29.150.164,c6:58:08:b6:db:bc,Ciberseguridad,Windows Server,32,8
+srv-0068,192.168.106.136,6c:71:00:ef:c2:74,Finanzas,Debian,16,16
+srv-0069,192.168.149.255,b8:d3:68:9c:7d:c5,Ciberseguridad,AlmaLinux,16,2
+srv-0070,192.168.98.114,c8:a1:b6:36:9b:26,Soporte,Ubuntu Server,32,4
+srv-0071,172.24.254.18,f6:40:29:52:2b:4d,Redes,Ubuntu Server,8,8
+srv-0072,10.127.153.66,1a:fd:9c:5f:88:4a,Soporte,Debian,16,2
+srv-0073,172.16.5.36,62:53:61:bf:05:ef,Ciberseguridad,AlmaLinux,2,8
+srv-0074,172.29.142.190,d4:fb:82:28:a0:69,Finanzas,Ubuntu Server,4,8
+srv-0075,172.27.61.133,04:3d:3f:41:cd:93,Soporte,Rocky Linux,16,16
+srv-0076,172.30.42.127,32:7c:a3:07:d3:62,Desarrollo,Rocky Linux,4,8
+srv-0077,192.168.160.225,66:92:e4:33:4b:62,Redes,AlmaLinux,16,4
+srv-0078,10.19.69.20,20:c5:d2:a2:84:72,Redes,Ubuntu Server,64,2
+srv-0079,192.168.78.102,6c:54:d4:ed:55:36,Desarrollo,Debian,4,2
+srv-0080,172.30.167.123,d8:fb:f3:21:8e:7e,Soporte,Ubuntu Server,64,2
+srv-0081,10.17.21.35,5c:fa:10:01:a9:cf,Desarrollo,Windows Server,8,16
+srv-0082,172.16.93.33,7c:10:35:7e:9d:4d,Soporte,Rocky Linux,8,4
+srv-0083,172.23.237.243,b8:ce:b0:9c:2b:76,Desarrollo,Ubuntu Server,8,16
+srv-0084,192.168.91.108,52:68:13:7e:06:8a,Ciberseguridad,Windows Server,32,16
+srv-0085,10.218.249.237,72:4c:5f:7c:f7:d2,Sistemas,Rocky Linux,4,2
+srv-0086,172.30.194.127,5a:19:ee:8b:72:f0,Desarrollo,Ubuntu Server,32,16
+srv-0087,192.168.32.48,a4:ef:f0:3a:e1:a6,Ciberseguridad,Debian,16,2
+srv-0088,172.17.17.138,ee:e3:7f:3e:8a:78,Desarrollo,Rocky Linux,8,16
+srv-0089,10.218.128.86,be:aa:7b:96:ee:c2,Sistemas,Rocky Linux,64,8
+srv-0090,172.16.196.82,b4:26:80:01:0f:6d,Finanzas,Ubuntu Server,64,2
+srv-0091,172.16.13.161,3c:9d:04:bd:25:23,Ciberseguridad,AlmaLinux,32,16
+srv-0092,192.168.61.114,9a:9b:1a:c2:d3:87,Desarrollo,Rocky Linux,8,2
+srv-0093,172.21.77.120,a0:61:ea:e8:7c:87,Soporte,Debian,16,4
+srv-0094,10.176.93.234,0a:49:ab:d7:1e:0c,Desarrollo,Windows Server,2,16
+srv-0095,192.168.154.175,d0:6f:e6:09:d3:a0,Redes,Rocky Linux,4,2
+srv-0096,10.156.2.133,8a:56:8a:9c:2e:7f,Finanzas,Ubuntu Server,32,2
+srv-0097,172.16.231.46,7a:2f:44:45:da:af,Ciberseguridad,Debian,8,16
+srv-0098,192.168.71.86,94:48:1d:3f:3d:5c,Soporte,Rocky Linux,64,8
+srv-0099,10.245.8.248,8e:d8:b8:8d:24:a6,Ciberseguridad,Rocky Linux,8,8
+srv-0100,192.168.104.27,fc:98:e8:2e:0e:bd,Finanzas,Rocky Linux,64,2
+srv-0101,10.67.143.4,22:40:5d:18:59:9d,Desarrollo,AlmaLinux,4,16
+srv-0102,10.23.212.112,b0:e8:6d:52:39:4a,Sistemas,Windows Server,8,16
+srv-0103,10.144.102.221,7c:90:64:eb:fe:fe,Ciberseguridad,AlmaLinux,64,2
+srv-0104,10.230.177.26,88:87:67:8c:d9:28,Sistemas,Ubuntu Server,8,8
+srv-0105,192.168.35.200,d2:6a:78:90:5d:c7,Desarrollo,Ubuntu Server,8,4
+srv-0106,10.16.11.112,ce:be:b5:3b:bf:f7,Sistemas,Rocky Linux,16,4
+srv-0107,10.246.168.192,92:47:54:a3:35:fc,Finanzas,Ubuntu Server,64,16
+srv-0108,192.168.69.156,12:9c:c2:85:f5:ca,Soporte,Rocky Linux,4,2
+srv-0109,192.168.38.57,fa:53:d5:df:36:55,Finanzas,Debian,64,2
+srv-0110,172.26.188.23,ac:9d:2f:dd:fc:45,Redes,AlmaLinux,8,16
+srv-0111,172.28.227.146,e2:0b:9c:a5:40:d1,Soporte,Ubuntu Server,64,2
+srv-0112,10.113.82.113,de:d5:5b:ef:05:db,Desarrollo,Ubuntu Server,64,2
+srv-0113,172.29.65.85,b8:cb:d7:0f:47:80,Sistemas,Rocky Linux,64,2
+srv-0114,192.168.109.159,c2:17:76:6f:67:87,Finanzas,AlmaLinux,64,4
+srv-0115,172.24.5.163,10:b1:9b:6e:1e:17,Sistemas,Windows Server,2,8
+srv-0116,192.168.44.95,94:da:92:14:5f:da,Ciberseguridad,AlmaLinux,4,4
+srv-0117,10.70.107.15,44:56:cc:47:43:a6,Finanzas,AlmaLinux,2,8
+srv-0118,172.22.181.69,1c:50:d0:51:32:62,Ciberseguridad,Debian,16,16
+srv-0119,172.21.198.66,34:b0:44:4f:57:1b,Sistemas,Debian,32,8
+srv-0120,10.121.196.63,a2:f7:2b:ca:39:f4,Soporte,Windows Server,4,16
+srv-0121,10.166.41.94,52:5c:54:dc:8a:5d,Sistemas,Rocky Linux,4,4
+srv-0122,10.131.213.106,20:e7:95:1a:78:1d,Soporte,Ubuntu Server,32,4
+srv-0123,10.208.173.254,7e:21:d8:e2:75:3f,Soporte,Debian,16,4
+srv-0124,172.19.188.128,92:b9:fc:e3:e2:ae,Soporte,Debian,4,2
+srv-0125,192.168.237.227,32:44:a5:f9:ff:f4,Soporte,Windows Server,64,4
+srv-0126,172.21.241.19,76:78:f6:58:93:63,Finanzas,Debian,2,2
+srv-0127,172.28.199.27,d0:9b:7f:0f:a3:80,Sistemas,Ubuntu Server,16,8
+srv-0128,10.191.7.129,58:2d:4c:2a:d4:99,Redes,Debian,2,16
+srv-0129,172.16.64.166,9a:bf:bb:57:3d:32,Redes,Debian,16,2
+srv-0130,10.204.68.203,c6:7a:26:73:0f:ef,Finanzas,Ubuntu Server,2,8
+srv-0131,172.28.28.89,50:64:5b:d1:c3:03,Soporte,Windows Server,64,2
+srv-0132,172.29.215.119,ca:f7:6b:27:f8:e7,Ciberseguridad,Rocky Linux,2,16
+srv-0133,10.196.64.42,50:ef:e6:aa:15:55,Soporte,Debian,2,4
+srv-0134,192.168.145.255,e8:d4:4e:ca:ea:8c,Desarrollo,Rocky Linux,32,8
+srv-0135,172.18.71.191,2c:6b:4b:71:96:96,Finanzas,Ubuntu Server,32,2
+srv-0136,10.77.236.64,26:57:9f:1f:10:76,Desarrollo,AlmaLinux,8,4
+srv-0137,10.86.249.73,5e:48:5a:bf:5b:dc,Desarrollo,AlmaLinux,8,16
+srv-0138,172.21.175.164,d2:52:74:a9:20:48,Desarrollo,Ubuntu Server,8,8
+srv-0139,192.168.1.173,02:0f:e5:33:91:c8,Sistemas,Rocky Linux,64,8
+srv-0140,172.23.1.132,98:9a:95:de:5a:8d,Sistemas,AlmaLinux,8,16
+srv-0141,10.2.239.58,3e:35:79:be:c8:bb,Sistemas,AlmaLinux,16,2
+srv-0142,192.168.175.143,aa:7e:f8:51:e5:40,Finanzas,Ubuntu Server,16,4
+srv-0143,192.168.151.7,96:e7:17:56:ea:aa,Ciberseguridad,AlmaLinux,16,16
+srv-0144,10.104.1.218,1a:9a:e6:f6:c4:82,Desarrollo,Rocky Linux,16,2
+srv-0145,172.24.78.255,cc:80:71:b1:5b:a6,Sistemas,Rocky Linux,64,4
+srv-0146,192.168.180.131,90:60:94:84:7d:2c,Ciberseguridad,Debian,16,4
+srv-0147,172.18.141.163,d8:a7:1f:73:28:43,Desarrollo,Rocky Linux,32,2
+srv-0148,10.238.39.201,ee:d0:55:96:41:5d,Desarrollo,Ubuntu Server,4,16
+srv-0149,172.31.89.254,66:fd:fa:8d:d8:54,Finanzas,Debian,2,16
+srv-0150,192.168.91.114,bc:8f:f1:fd:13:4d,Desarrollo,Windows Server,16,16
+srv-0151,172.21.130.25,86:8c:c7:79:8e:c1,Finanzas,Rocky Linux,32,2
+srv-0152,172.23.184.253,f6:9f:54:ab:e4:43,Redes,Ubuntu Server,32,16
+srv-0153,192.168.11.176,1a:6d:64:fc:42:b9,Desarrollo,Ubuntu Server,2,2
+srv-0154,172.20.248.202,84:fa:b2:db:59:77,Soporte,Windows Server,64,16
+srv-0155,192.168.125.129,f2:51:a1:52:d0:70,Desarrollo,AlmaLinux,32,2
+srv-0156,172.21.123.206,68:f0:b8:8d:d6:ae,Ciberseguridad,Rocky Linux,16,4
+srv-0157,192.168.215.207,58:77:bd:25:3b:22,Desarrollo,Windows Server,4,2
+srv-0158,192.168.180.198,7a:bf:b4:7a:05:7f,Finanzas,AlmaLinux,4,8
+srv-0159,10.131.7.25,f8:eb:1c:fb:43:51,Finanzas,AlmaLinux,8,16
+srv-0160,192.168.168.173,ca:3e:d8:66:12:87,Redes,Ubuntu Server,4,16
+srv-0161,10.36.190.171,a4:d0:e6:d5:12:f8,Ciberseguridad,AlmaLinux,64,4
+srv-0162,192.168.232.19,72:94:4c:93:59:ab,Sistemas,Windows Server,16,8
+srv-0163,192.168.25.69,a8:7e:24:82:60:06,Sistemas,Windows Server,64,16
+srv-0164,192.168.88.60,a4:a0:dc:4c:1b:8e,Sistemas,Windows Server,16,8
+srv-0165,192.168.47.72,6c:0d:ea:6a:c1:19,Soporte,Windows Server,4,16
+srv-0166,10.12.2.205,3c:32:d7:44:da:c9,Desarrollo,Windows Server,16,2
+srv-0167,172.16.172.179,3e:61:f0:85:72:0b,Redes,Debian,8,8
+srv-0168,192.168.155.40,28:a0:9b:1a:63:05,Finanzas,Debian,32,8
+srv-0169,10.179.53.247,c6:cf:70:32:b0:3c,Ciberseguridad,AlmaLinux,64,2
+srv-0170,172.22.244.60,fc:a0:19:18:87:9d,Redes,Windows Server,4,16
+srv-0171,192.168.125.37,64:87:86:b3:74:ec,Desarrollo,Rocky Linux,16,8
+srv-0172,192.168.118.194,fc:dd:d9:72:21:9a,Sistemas,Debian,64,4
+srv-0173,10.91.253.151,26:db:af:9f:2d:09,Finanzas,Debian,32,2
+srv-0174,192.168.243.193,06:41:bf:01:d6:9b,Desarrollo,AlmaLinux,8,4
+srv-0175,10.13.86.94,46:1a:fc:5f:63:11,Desarrollo,Debian,8,16
+srv-0176,172.25.171.99,e0:a3:24:71:97:f6,Soporte,AlmaLinux,16,16
+srv-0177,192.168.53.91,7c:1c:93:9e:27:eb,Ciberseguridad,Windows Server,16,2
+srv-0178,10.159.55.14,7a:45:dc:db:6a:21,Soporte,Rocky Linux,16,2
+srv-0179,172.24.70.147,80:f8:52:64:6f:ed,Desarrollo,Rocky Linux,2,4
+srv-0180,10.16.209.212,5e:42:39:a5:6e:bb,Sistemas,Windows Server,16,8
+srv-0181,172.18.4.224,5e:df:49:51:3c:c4,Redes,Debian,64,2
+srv-0182,10.203.141.125,6e:b5:69:d1:e3:98,Redes,Rocky Linux,64,2
+srv-0183,10.69.132.64,66:4c:7d:ee:6f:05,Ciberseguridad,Ubuntu Server,2,4
+srv-0184,172.31.225.159,42:61:6c:56:a2:49,Finanzas,Windows Server,8,16
+srv-0185,192.168.68.131,d0:c3:53:cc:f3:36,Sistemas,Rocky Linux,16,16
+srv-0186,172.18.84.208,ae:87:11:8c:25:f8,Sistemas,Debian,8,16
+srv-0187,172.26.130.95,46:dc:46:9c:aa:87,Ciberseguridad,Windows Server,16,16
+srv-0188,192.168.40.0,14:89:d8:ae:fd:44,Ciberseguridad,Debian,64,2
+srv-0189,172.26.50.141,52:11:0f:dd:b8:0a,Sistemas,Debian,64,4
+srv-0190,192.168.23.85,d2:b0:24:70:b4:b3,Ciberseguridad,AlmaLinux,8,4
+srv-0191,10.153.231.207,68:3f:dd:b5:fd:99,Soporte,AlmaLinux,2,16
+srv-0192,172.31.221.221,86:50:f1:74:b0:2d,Redes,Rocky Linux,32,2
+srv-0193,192.168.252.129,86:0c:12:ec:6d:5b,Desarrollo,Windows Server,4,8
+srv-0194,172.20.162.230,e4:1f:a4:16:39:31,Finanzas,Debian,8,4
+srv-0195,192.168.179.19,b6:ef:ea:96:00:c6,Finanzas,Ubuntu Server,64,8
+srv-0196,10.254.14.225,8c:22:f6:c5:a2:b3,Desarrollo,Rocky Linux,2,4
+srv-0197,172.25.9.46,02:28:97:e4:56:0a,Finanzas,Ubuntu Server,4,4
+srv-0198,172.27.160.125,e6:21:a3:e3:a1:a7,Redes,Ubuntu Server,4,4
+srv-0199,172.25.56.196,88:53:72:23:7c:90,Sistemas,Windows Server,16,4
+srv-0200,192.168.178.109,02:7b:b4:8b:3e:5c,Soporte,Ubuntu Server,64,2
+srv-0201,172.22.100.152,e2:07:2c:fa:2d:a4,Ciberseguridad,Windows Server,8,16
+srv-0202,192.168.191.216,98:ec:6b:13:67:51,Soporte,Debian,32,2
+srv-0203,192.168.245.141,dc:b5:dd:05:e6:62,Soporte,Ubuntu Server,8,16
+srv-0204,192.168.10.19,90:dc:33:63:f9:16,Finanzas,AlmaLinux,64,16
+srv-0205,10.87.253.20,c0:98:9b:68:1e:d8,Soporte,Debian,64,16
+srv-0206,192.168.133.221,a6:c1:3d:47:5a:a5,Desarrollo,Debian,64,16
+srv-0207,172.20.131.111,12:df:8c:fc:58:73,Soporte,AlmaLinux,2,8
+srv-0208,172.27.142.91,d6:f4:59:85:cd:99,Redes,Ubuntu Server,32,8
+srv-0209,10.158.198.4,d2:69:76:53:f6:c7,Redes,Debian,32,8
+srv-0210,172.18.16.37,32:b9:cf:ec:5a:0f,Sistemas,Windows Server,2,2
+srv-0211,10.104.112.245,44:bd:ad:a4:bc:fb,Soporte,Debian,4,2
+srv-0212,10.13.96.136,66:22:bd:1f:7c:24,Soporte,AlmaLinux,16,8
+srv-0213,192.168.50.153,94:b2:9f:b0:f9:85,Soporte,AlmaLinux,2,8
+srv-0214,10.213.120.76,e2:e1:3d:97:d7:1e,Sistemas,AlmaLinux,8,4
+srv-0215,10.11.33.113,72:c8:1b:e9:d6:e6,Redes,AlmaLinux,2,8
+srv-0216,172.17.234.198,9c:de:03:c4:90:b1,Redes,Debian,4,4
+srv-0217,172.21.122.38,18:04:31:b4:6e:18,Redes,Windows Server,4,2
+srv-0218,10.124.64.148,e8:12:79:1d:a1:94,Finanzas,Debian,64,4
+srv-0219,192.168.164.161,a6:47:78:9d:e6:cc,Desarrollo,Debian,4,16
+srv-0220,192.168.228.38,c4:84:3e:2f:00:c0,Desarrollo,Rocky Linux,2,16
+srv-0221,192.168.72.109,ac:82:4a:81:ad:4f,Redes,AlmaLinux,2,2
+srv-0222,192.168.126.14,62:c9:f1:bf:b6:1a,Finanzas,Ubuntu Server,2,16
+srv-0223,192.168.120.160,3a:cd:0d:eb:47:f7,Redes,Ubuntu Server,32,2
+srv-0224,192.168.214.4,24:c3:f1:4d:35:b7,Ciberseguridad,AlmaLinux,32,8
+srv-0225,172.17.175.171,6c:3c:dd:32:0a:48,Sistemas,AlmaLinux,16,16
+srv-0226,192.168.67.170,0a:16:3c:19:57:70,Finanzas,Ubuntu Server,2,16
+srv-0227,172.21.212.49,f2:f4:14:bf:23:00,Soporte,AlmaLinux,4,8
+srv-0228,192.168.110.109,d2:25:68:e9:ef:ac,Desarrollo,Rocky Linux,2,4
+srv-0229,192.168.184.216,78:f6:a6:1f:a9:f3,Redes,Debian,32,4
+srv-0230,10.207.29.20,ca:b1:db:b7:0c:be,Ciberseguridad,Ubuntu Server,32,2
+srv-0231,192.168.219.238,5e:d0:4d:4e:bd:50,Redes,AlmaLinux,32,2
+srv-0232,172.17.111.158,14:e3:5a:88:b9:e6,Ciberseguridad,Ubuntu Server,4,16
+srv-0233,192.168.67.152,dc:ce:b6:27:94:cc,Desarrollo,Windows Server,2,2
+srv-0234,172.31.35.149,ca:cd:dc:82:70:c6,Sistemas,AlmaLinux,2,2
+srv-0235,192.168.222.69,68:a3:14:41:38:a9,Sistemas,AlmaLinux,32,4
+srv-0236,172.31.25.66,ec:52:21:47:78:97,Ciberseguridad,Ubuntu Server,4,16
+srv-0237,172.20.219.19,06:60:f7:2b:ac:44,Redes,Windows Server,32,16
+srv-0238,172.22.217.159,de:7b:d8:cd:99:7c,Redes,AlmaLinux,16,8
+srv-0239,10.223.86.213,ae:3e:6f:73:49:c7,Ciberseguridad,Rocky Linux,2,8
+srv-0240,10.215.72.228,ec:be:2e:5f:10:5b,Finanzas,Debian,64,2
+srv-0241,192.168.57.183,f2:dd:a1:b7:ab:6e,Soporte,Debian,4,8
+srv-0242,10.243.76.25,6c:14:cd:26:54:7c,Soporte,Windows Server,8,4
+srv-0243,172.22.41.150,dc:1e:43:99:f6:25,Soporte,Windows Server,8,2
+srv-0244,192.168.15.230,24:9e:02:35:51:0c,Ciberseguridad,Ubuntu Server,4,4
+srv-0245,192.168.53.69,6a:ba:1d:63:3d:55,Ciberseguridad,Ubuntu Server,8,4
+srv-0246,172.23.184.248,02:7d:ce:e0:40:25,Ciberseguridad,Ubuntu Server,16,2
+srv-0247,10.75.161.21,b8:5d:f3:9c:b3:94,Redes,Windows Server,16,16
+srv-0248,172.18.241.56,3e:e8:4d:ca:c3:1a,Redes,Ubuntu Server,16,8
+srv-0249,172.25.151.67,0c:15:21:a3:11:7c,Redes,Rocky Linux,16,8
+srv-0250,10.38.169.169,e2:24:91:82:21:87,Soporte,Debian,2,4
+srv-0251,172.19.242.34,2a:de:42:19:1b:55,Finanzas,Debian,8,8
+srv-0252,172.29.69.135,78:27:a5:2c:3b:60,Desarrollo,Debian,16,8
+srv-0253,10.18.198.244,b4:9d:b6:05:cb:e1,Sistemas,Ubuntu Server,8,8
+srv-0254,172.22.37.119,86:2d:5e:0b:6c:1a,Desarrollo,Debian,32,8
+srv-0255,172.20.158.45,92:fa:ee:b5:d8:96,Ciberseguridad,Ubuntu Server,32,16
+srv-0256,192.168.86.124,88:e2:4d:67:21:7e,Ciberseguridad,Ubuntu Server,2,4
+srv-0257,172.18.165.248,7e:3f:8b:29:40:e6,Desarrollo,AlmaLinux,8,16
+srv-0258,172.29.119.160,7a:89:d2:01:38:d3,Desarrollo,Ubuntu Server,2,16
+srv-0259,172.26.54.145,b4:8b:00:a7:c6:37,Sistemas,Debian,8,8
+srv-0260,10.220.112.240,b2:20:01:9e:b3:41,Redes,Rocky Linux,2,8
+srv-0261,192.168.111.189,8c:04:d1:d9:76:3b,Finanzas,Rocky Linux,4,16
+srv-0262,10.86.99.95,dc:ba:d8:3f:04:4b,Desarrollo,Debian,8,16
+srv-0263,172.17.104.13,ee:7b:89:fa:9e:78,Finanzas,Debian,32,2
+srv-0264,172.24.102.192,1c:fc:6f:68:8d:83,Ciberseguridad,Windows Server,64,4
+srv-0265,172.24.171.41,9e:0d:4f:dc:2a:c9,Desarrollo,Windows Server,64,4
+srv-0266,172.24.147.108,b8:03:12:45:ff:e6,Sistemas,Ubuntu Server,32,16
+srv-0267,192.168.111.187,46:0c:1b:86:e0:3a,Redes,Rocky Linux,4,4
+srv-0268,192.168.98.77,58:c4:13:9d:74:3f,Sistemas,Debian,16,2
+srv-0269,172.21.93.164,aa:3d:43:a4:67:5b,Redes,Windows Server,64,2
+srv-0270,192.168.71.108,a8:a6:ae:c1:6d:42,Finanzas,Debian,64,2
+srv-0271,192.168.155.28,d6:40:a8:7c:7a:46,Redes,AlmaLinux,32,8
+srv-0272,10.53.249.226,0a:51:6c:7a:b1:92,Redes,Debian,4,4
+srv-0273,10.251.181.29,10:cc:51:bc:37:49,Soporte,Rocky Linux,8,16
+srv-0274,192.168.184.87,5a:68:63:6a:22:38,Finanzas,Debian,32,8
+srv-0275,192.168.60.192,08:77:5f:54:8e:62,Soporte,Rocky Linux,32,16
+srv-0276,172.22.136.208,1c:46:a6:17:d9:16,Soporte,Debian,4,16
+srv-0277,10.124.62.193,b2:0a:7b:54:71:18,Sistemas,Debian,64,16
+srv-0278,192.168.40.95,d6:8f:d6:98:25:8a,Sistemas,Ubuntu Server,4,16
+srv-0279,10.172.248.107,56:64:91:22:a6:5d,Redes,Rocky Linux,32,2
+srv-0280,172.16.233.149,ae:2a:03:84:17:6f,Sistemas,AlmaLinux,64,4
+srv-0281,172.24.129.155,f4:46:b5:d4:e0:c3,Finanzas,Rocky Linux,16,4
+srv-0282,172.31.195.65,e4:37:8e:84:5e:1c,Desarrollo,Debian,16,8
+srv-0283,192.168.175.99,60:d4:94:93:60:d5,Soporte,Ubuntu Server,8,2
+srv-0284,10.204.119.117,20:55:91:7f:0e:dd,Soporte,Windows Server,16,2
+srv-0285,192.168.85.85,f0:f6:90:9d:14:82,Finanzas,AlmaLinux,16,16
+srv-0286,172.18.17.10,3e:89:26:ff:de:cb,Ciberseguridad,AlmaLinux,16,16
+srv-0287,172.25.139.116,50:8f:1a:f0:dc:1c,Redes,Windows Server,4,16
+srv-0288,192.168.56.153,52:8b:e5:d8:c8:c4,Sistemas,Debian,16,16
+srv-0289,172.16.216.60,0c:a5:34:f3:49:39,Soporte,AlmaLinux,2,4
+srv-0290,10.27.160.122,be:26:1d:5a:a0:3e,Soporte,Ubuntu Server,64,8
+srv-0291,10.131.106.220,c4:d6:d2:59:1e:6e,Finanzas,Debian,4,16
+srv-0292,192.168.139.107,6a:a3:5f:14:46:bc,Ciberseguridad,AlmaLinux,2,4
+srv-0293,10.44.214.218,f6:e3:3a:69:9c:d4,Soporte,Rocky Linux,16,8
+srv-0294,172.24.242.13,bc:e4:fd:fd:7f:c8,Desarrollo,Windows Server,4,16
+srv-0295,192.168.3.41,b8:fd:36:d1:e5:c0,Finanzas,Debian,2,2
+srv-0296,172.29.24.69,3c:d6:8d:b2:3c:2b,Desarrollo,AlmaLinux,2,8
+srv-0297,192.168.252.167,08:d1:98:79:83:d4,Sistemas,Rocky Linux,8,2
+srv-0298,172.25.144.133,e0:bf:d3:a5:2e:95,Finanzas,AlmaLinux,32,4
+srv-0299,192.168.236.76,22:b2:01:1d:fc:f7,Sistemas,Windows Server,2,4
+srv-0300,192.168.49.113,4c:71:29:00:93:14,Finanzas,Debian,8,16
+srv-0301,172.30.68.157,4e:47:98:13:7c:7e,Redes,Debian,32,16
+srv-0302,10.22.143.199,30:b7:3d:5c:f5:5c,Soporte,Windows Server,8,16
+srv-0303,10.43.111.1,34:54:11:47:bd:35,Desarrollo,Windows Server,32,8
+srv-0304,10.144.181.126,2e:44:77:f6:ad:f1,Finanzas,Rocky Linux,16,2
+srv-0305,192.168.137.103,1a:d0:8f:e9:e5:c8,Ciberseguridad,AlmaLinux,64,4
+srv-0306,172.16.36.95,e0:a8:cb:a8:65:6c,Redes,Ubuntu Server,32,8
+srv-0307,172.27.63.33,00:37:cd:59:7b:1e,Finanzas,Rocky Linux,16,16
+srv-0308,172.21.103.218,c0:a6:bf:bd:34:f8,Finanzas,Rocky Linux,16,4
+srv-0309,172.19.78.100,00:04:36:04:ff:7a,Desarrollo,Debian,2,8
+srv-0310,10.176.237.122,ec:1f:9d:2e:68:e6,Soporte,Windows Server,64,4
+srv-0311,172.24.144.250,14:92:10:f5:d9:54,Redes,Rocky Linux,64,8
+srv-0312,192.168.111.187,a0:f6:b6:06:49:7f,Ciberseguridad,Rocky Linux,64,8
+srv-0313,192.168.15.76,82:80:da:ab:89:c6,Sistemas,Windows Server,32,16
+srv-0314,10.39.217.196,08:cb:44:ed:b6:a1,Sistemas,Ubuntu Server,16,16
+srv-0315,192.168.226.221,96:41:2a:0a:90:51,Finanzas,Rocky Linux,32,16
+srv-0316,192.168.91.41,ee:dc:8f:0a:45:2a,Redes,Rocky Linux,16,16
+srv-0317,10.29.13.95,06:58:2a:21:8c:95,Desarrollo,Windows Server,4,8
+srv-0318,172.24.96.246,e2:7d:33:ce:2c:82,Soporte,Windows Server,4,4
+srv-0319,172.19.109.131,96:6f:fa:85:65:b0,Soporte,Windows Server,64,2
+srv-0320,10.5.48.157,7a:ba:2e:93:30:fe,Sistemas,Ubuntu Server,16,4
+srv-0321,192.168.115.69,68:1e:60:67:6f:6c,Ciberseguridad,AlmaLinux,16,2
+srv-0322,172.20.20.181,1e:95:37:52:db:54,Sistemas,Debian,8,8
+srv-0323,192.168.151.139,70:9f:cf:07:86:4c,Sistemas,Windows Server,4,16
+srv-0324,172.25.181.62,c8:2f:12:5f:e1:9f,Finanzas,Ubuntu Server,2,2
+srv-0325,192.168.80.103,da:ec:8b:2b:35:b8,Soporte,AlmaLinux,8,8
+srv-0326,172.17.158.86,20:a7:be:a7:d9:f9,Finanzas,Ubuntu Server,64,8
+srv-0327,192.168.59.205,f0:8b:1c:5e:8f:d7,Sistemas,Ubuntu Server,2,16
+srv-0328,10.230.17.80,ee:ff:d7:4d:54:f3,Finanzas,Windows Server,4,4
+srv-0329,192.168.42.144,38:50:93:14:d9:76,Sistemas,Debian,32,16
+srv-0330,192.168.114.54,6e:ba:6f:0a:77:76,Desarrollo,AlmaLinux,16,8
+srv-0331,192.168.208.178,e4:af:16:e5:89:93,Desarrollo,Rocky Linux,2,2
+srv-0332,10.54.159.158,7c:84:ec:f0:54:7f,Finanzas,Ubuntu Server,16,2
+srv-0333,172.17.151.114,32:77:63:e2:7f:bc,Ciberseguridad,Debian,16,16
+srv-0334,192.168.123.158,88:57:82:b2:65:e9,Sistemas,AlmaLinux,2,2
+srv-0335,192.168.25.106,bc:fc:6a:ce:88:5f,Sistemas,Windows Server,64,2
+srv-0336,172.26.253.58,ec:b7:e3:34:6e:9a,Soporte,Ubuntu Server,16,4
+srv-0337,192.168.210.142,ae:6c:b3:21:d3:1a,Redes,Ubuntu Server,64,16
+srv-0338,172.19.16.60,3e:b9:32:15:6d:62,Desarrollo,Rocky Linux,2,8
+srv-0339,172.25.222.31,e8:65:38:d4:d2:fa,Desarrollo,Debian,16,4
+srv-0340,172.28.64.205,ac:17:e3:8a:f0:ab,Sistemas,Debian,32,4
+srv-0341,10.80.25.229,a2:47:47:4b:a9:dc,Redes,Rocky Linux,32,4
+srv-0342,172.17.235.164,b2:ad:2f:5b:29:dd,Desarrollo,Debian,16,8
+srv-0343,192.168.23.170,04:5c:53:5c:e6:22,Desarrollo,Debian,4,8
+srv-0344,172.28.106.236,64:c3:d6:87:35:19,Redes,Debian,32,4
+srv-0345,10.2.34.92,e2:b9:40:97:f8:44,Soporte,Ubuntu Server,8,16
+srv-0346,192.168.239.52,3a:88:89:52:b4:d8,Desarrollo,Debian,64,2
+srv-0347,172.29.110.188,ea:f4:3d:65:cf:54,Desarrollo,Ubuntu Server,16,4
+srv-0348,172.27.12.249,5a:45:3e:92:ab:0f,Sistemas,AlmaLinux,16,2
+srv-0349,172.23.245.200,6c:12:e6:50:94:93,Ciberseguridad,Ubuntu Server,32,8
+srv-0350,192.168.161.85,ec:bf:f9:f6:2c:ca,Finanzas,Rocky Linux,32,2
+srv-0351,10.174.239.25,34:30:3a:38:60:c8,Finanzas,Windows Server,64,2
+srv-0352,10.32.143.181,d6:be:81:08:5d:0f,Ciberseguridad,Windows Server,8,16
+srv-0353,10.166.61.87,58:62:b1:32:4f:60,Soporte,AlmaLinux,8,2
+srv-0354,172.17.132.236,f6:17:22:13:e0:4d,Redes,Windows Server,16,4
+srv-0355,10.37.161.39,5e:74:a2:e0:17:18,Soporte,Debian,64,2
+srv-0356,192.168.212.73,ba:76:80:99:87:1e,Ciberseguridad,AlmaLinux,4,4
+srv-0357,172.20.71.170,cc:80:37:64:2e:49,Finanzas,Debian,16,8
+srv-0358,192.168.52.232,a6:b1:a6:2d:fe:c4,Soporte,Windows Server,8,2
+srv-0359,10.181.69.12,18:f8:6c:85:c9:8b,Finanzas,Ubuntu Server,8,8
+srv-0360,10.180.151.15,26:71:6d:84:1b:86,Desarrollo,Ubuntu Server,64,8
+srv-0361,10.94.171.108,1a:c4:c9:83:19:e7,Redes,Ubuntu Server,32,16
+srv-0362,192.168.128.198,8c:93:90:6e:6d:5b,Soporte,Rocky Linux,16,2
+srv-0363,10.97.195.148,b8:1d:36:3e:3b:26,Redes,AlmaLinux,8,2
+srv-0364,192.168.63.113,76:e6:4d:ff:65:16,Sistemas,Windows Server,4,2
+srv-0365,192.168.159.207,14:80:8e:8a:0a:06,Redes,Debian,32,4
+srv-0366,10.238.219.247,8a:5f:ea:21:5c:f7,Sistemas,Rocky Linux,32,8
+srv-0367,192.168.158.54,96:2c:7b:54:07:dc,Finanzas,AlmaLinux,32,8
+srv-0368,192.168.244.40,5e:11:db:e2:3e:df,Finanzas,Debian,32,16
+srv-0369,192.168.32.125,cc:05:c7:06:2c:7a,Desarrollo,Windows Server,32,8
+srv-0370,10.205.98.119,e0:d3:8d:64:18:2d,Redes,Debian,8,4
+srv-0371,172.27.37.55,46:16:e4:eb:78:d0,Redes,Debian,2,4
+srv-0372,172.30.182.115,94:fe:33:e7:4d:e3,Finanzas,AlmaLinux,8,16
+srv-0373,172.22.77.97,3a:55:6d:fc:88:39,Redes,Windows Server,8,4
+srv-0374,172.24.158.71,32:ef:3e:dc:be:fc,Desarrollo,Windows Server,4,2
+srv-0375,172.31.30.208,3e:17:ea:5c:79:86,Redes,Ubuntu Server,64,4
+srv-0376,172.30.66.197,aa:7e:35:0f:ef:61,Soporte,Windows Server,2,16
+srv-0377,10.29.10.68,26:15:24:bb:55:ac,Finanzas,Ubuntu Server,32,2
+srv-0378,192.168.181.206,b2:73:2d:27:8a:f6,Soporte,Ubuntu Server,8,16
+srv-0379,10.23.237.138,c6:49:4b:78:1b:d5,Redes,Rocky Linux,4,8
+srv-0380,172.29.164.159,c6:4f:67:26:99:5d,Soporte,Rocky Linux,2,4
+srv-0381,172.21.192.112,ba:f3:90:42:32:e7,Redes,Windows Server,2,4
+srv-0382,172.19.237.233,ac:d6:fa:9f:85:b0,Sistemas,AlmaLinux,2,4
+srv-0383,192.168.230.192,80:11:33:23:22:c8,Soporte,Windows Server,64,8
+srv-0384,192.168.31.224,a4:12:6a:af:12:aa,Redes,Windows Server,4,4
+srv-0385,192.168.78.147,fc:de:66:03:aa:c8,Sistemas,Ubuntu Server,8,16
+srv-0386,10.76.57.99,8e:99:34:a0:8c:1e,Ciberseguridad,Ubuntu Server,2,4
+srv-0387,10.219.163.75,22:a4:c7:d0:26:68,Soporte,Ubuntu Server,16,16
+srv-0388,192.168.195.57,62:0a:be:88:2c:6d,Sistemas,AlmaLinux,16,8
+srv-0389,10.186.147.63,52:a7:dd:f6:f3:a5,Sistemas,Ubuntu Server,16,8
+srv-0390,10.175.131.14,14:69:38:4b:78:4b,Ciberseguridad,Windows Server,32,4
+srv-0391,10.187.13.149,58:4c:da:6b:81:e0,Soporte,Ubuntu Server,16,16
+srv-0392,10.158.206.64,26:30:ff:4c:4a:16,Sistemas,Rocky Linux,16,16
+srv-0393,172.17.60.207,d6:f3:ff:32:e7:02,Sistemas,AlmaLinux,16,16
+srv-0394,10.64.170.205,2c:0b:67:ed:32:5d,Finanzas,Rocky Linux,32,8
+srv-0395,172.24.79.215,f2:58:1c:65:02:bb,Sistemas,AlmaLinux,64,16
+srv-0396,10.82.90.34,5e:51:c3:b0:92:8b,Soporte,Debian,2,16
+srv-0397,172.31.91.8,08:0e:e4:e6:c2:1b,Soporte,Windows Server,16,4
+srv-0398,10.113.199.222,ea:a8:17:a5:fb:72,Finanzas,Windows Server,32,16
+srv-0399,172.20.46.124,38:6a:d8:e9:59:c8,Soporte,AlmaLinux,2,4
+srv-0400,10.113.137.227,cc:9e:83:20:a4:7d,Soporte,Rocky Linux,16,8
+srv-0401,172.28.201.137,70:d2:48:40:80:01,Sistemas,Windows Server,16,4
+srv-0402,10.117.35.197,b4:22:d5:c9:66:49,Finanzas,Debian,4,8
+srv-0403,192.168.174.227,6a:81:31:42:ac:f4,Sistemas,Rocky Linux,16,8
+srv-0404,10.78.86.103,66:69:90:4d:56:c8,Finanzas,Rocky Linux,8,2
+srv-0405,192.168.163.233,62:ae:02:79:ae:3f,Desarrollo,Rocky Linux,16,4
+srv-0406,192.168.214.54,a0:71:b5:5e:4c:69,Desarrollo,AlmaLinux,32,2
+srv-0407,192.168.23.134,6e:30:c7:59:ad:cb,Redes,Rocky Linux,4,2
+srv-0408,172.22.143.141,64:d0:f8:93:e4:f6,Finanzas,Rocky Linux,32,8
+srv-0409,192.168.46.71,1c:78:90:a9:c5:5b,Soporte,Ubuntu Server,32,8
+srv-0410,10.135.71.215,2e:cc:6a:d8:cc:58,Finanzas,Windows Server,4,8
+srv-0411,172.20.119.138,ec:da:e4:50:e6:3f,Redes,Ubuntu Server,4,16
+srv-0412,10.13.32.191,80:d1:8c:9f:9f:20,Soporte,AlmaLinux,4,4
+srv-0413,10.203.215.91,4a:f7:ee:af:7e:72,Soporte,Ubuntu Server,8,2
+srv-0414,192.168.201.243,76:e3:40:75:53:1f,Sistemas,Windows Server,64,2
+srv-0415,192.168.19.199,ae:8f:a4:5a:83:5a,Sistemas,Ubuntu Server,16,4
+srv-0416,172.21.186.20,76:08:ab:05:76:8c,Soporte,Debian,8,4
+srv-0417,10.99.228.208,ac:bb:ee:8b:61:4f,Ciberseguridad,Debian,2,8
+srv-0418,10.234.107.162,8c:47:9f:76:0e:23,Sistemas,Rocky Linux,64,16
+srv-0419,192.168.150.243,90:13:46:9a:b9:76,Ciberseguridad,Rocky Linux,4,4
+srv-0420,192.168.219.133,56:64:64:bb:f3:7f,Sistemas,Debian,4,4
+srv-0421,10.187.254.51,e0:96:4a:a5:99:63,Ciberseguridad,Windows Server,8,16
+srv-0422,172.21.93.49,9a:8d:3d:e3:70:d2,Desarrollo,Rocky Linux,64,8
+srv-0423,192.168.27.11,7e:c7:87:ff:33:e8,Redes,Rocky Linux,16,16
+srv-0424,10.241.251.247,b6:b5:d2:d5:aa:c4,Desarrollo,AlmaLinux,16,8
+srv-0425,10.119.30.57,98:80:aa:aa:be:bf,Redes,Windows Server,32,2
+srv-0426,10.151.7.16,68:de:b8:82:20:18,Desarrollo,Windows Server,64,8
+srv-0427,172.28.83.167,0e:70:74:bd:b4:97,Finanzas,Debian,32,2
+srv-0428,192.168.252.36,46:84:8e:99:47:88,Ciberseguridad,AlmaLinux,64,8
+srv-0429,192.168.58.239,80:91:90:d5:c8:8a,Soporte,Rocky Linux,64,2
+srv-0430,10.183.30.74,8c:aa:0a:61:28:ea,Sistemas,Debian,64,2
+srv-0431,192.168.116.27,92:69:7c:be:68:31,Soporte,Windows Server,4,2
+srv-0432,172.16.104.82,bc:be:ff:32:bc:97,Finanzas,Rocky Linux,8,2
+srv-0433,172.24.159.116,5a:1e:8c:ec:68:77,Finanzas,AlmaLinux,8,16
+srv-0434,192.168.167.212,b6:37:9e:26:e0:95,Desarrollo,Rocky Linux,64,16
+srv-0435,10.109.47.137,6c:43:3e:1b:05:74,Desarrollo,Windows Server,4,16
+srv-0436,192.168.81.222,58:4a:59:65:01:84,Finanzas,Ubuntu Server,32,2
+srv-0437,192.168.99.21,a2:d0:0b:4e:75:74,Finanzas,Debian,2,8
+srv-0438,10.166.206.91,b4:e1:46:79:8e:db,Ciberseguridad,Debian,4,4
+srv-0439,192.168.114.248,dc:ea:3d:a9:bd:56,Sistemas,Windows Server,2,16
+srv-0440,10.178.235.207,66:34:e8:af:54:10,Redes,Debian,8,8
+srv-0441,10.145.251.168,76:14:82:16:f7:a2,Desarrollo,Rocky Linux,64,8
+srv-0442,10.28.114.211,30:00:31:b6:0c:73,Sistemas,Windows Server,16,8
+srv-0443,192.168.220.29,96:f1:0e:9c:44:18,Redes,Debian,32,16
+srv-0444,10.1.35.191,24:50:02:e4:df:d3,Redes,Debian,4,4
+srv-0445,172.24.0.86,dc:b5:eb:0f:e5:88,Desarrollo,Ubuntu Server,32,4
+srv-0446,192.168.207.113,f4:15:98:27:90:db,Redes,Windows Server,32,2
+srv-0447,10.140.216.94,c4:af:1b:c6:e9:68,Finanzas,Debian,16,2
+srv-0448,192.168.249.146,08:26:f6:e1:81:38,Ciberseguridad,Windows Server,64,4
+srv-0449,192.168.170.216,66:e3:46:89:76:f9,Ciberseguridad,Rocky Linux,2,8
+srv-0450,192.168.134.70,34:5d:a6:73:cd:99,Sistemas,Ubuntu Server,16,4
+srv-0451,172.19.202.136,ba:ba:46:c6:2e:d8,Ciberseguridad,Debian,16,2
+srv-0452,10.180.192.169,2a:42:e7:98:a8:06,Sistemas,Ubuntu Server,64,2
+srv-0453,192.168.211.76,e0:3a:d5:37:5c:ce,Ciberseguridad,AlmaLinux,8,2
+srv-0454,192.168.116.152,18:f6:51:b4:dd:71,Sistemas,Windows Server,64,8
+srv-0455,192.168.151.208,f0:13:ba:f9:84:b5,Ciberseguridad,Debian,16,16
+srv-0456,172.21.125.157,7a:f5:0c:69:d5:15,Finanzas,Debian,4,16
+srv-0457,10.152.149.58,2c:3f:4a:1e:f3:e3,Soporte,Debian,32,4
+srv-0458,192.168.103.5,22:21:88:65:e5:8d,Redes,AlmaLinux,64,16
+srv-0459,10.64.251.3,68:ea:c4:dc:b7:9c,Redes,Rocky Linux,4,16
+srv-0460,10.133.115.35,08:8f:17:c9:26:71,Soporte,Debian,16,16
+srv-0461,10.72.202.183,88:c7:c4:60:c2:d5,Ciberseguridad,Ubuntu Server,64,16
+srv-0462,10.201.188.199,36:ef:f6:07:71:37,Ciberseguridad,Debian,4,16
+srv-0463,192.168.87.132,2c:0a:d6:32:8a:65,Ciberseguridad,Windows Server,4,8
+srv-0464,192.168.95.116,80:e8:66:d2:3e:9a,Sistemas,Debian,32,2
+srv-0465,192.168.220.113,10:68:33:43:7e:b6,Sistemas,Ubuntu Server,4,2
+srv-0466,172.18.251.172,b4:cf:da:b9:50:c6,Desarrollo,Debian,32,8
+srv-0467,172.20.199.142,40:75:c2:b2:34:6a,Redes,Debian,32,8
+srv-0468,10.6.130.200,d8:aa:d0:1d:5f:71,Ciberseguridad,Debian,2,2
+srv-0469,172.20.255.94,3e:5a:79:f4:25:95,Desarrollo,Ubuntu Server,32,16
+srv-0470,172.28.8.153,92:24:79:19:bd:6d,Desarrollo,Rocky Linux,32,16
+srv-0471,172.19.55.28,1a:9d:6a:b7:d6:e8,Sistemas,Ubuntu Server,2,4
+srv-0472,10.211.203.196,e4:63:1f:0d:59:00,Desarrollo,Debian,4,8
+srv-0473,10.5.54.176,fa:f8:7c:ef:f1:f7,Desarrollo,Windows Server,16,8
+srv-0474,172.22.59.1,1a:1d:5f:3c:d4:93,Ciberseguridad,Debian,16,16
+srv-0475,10.203.102.86,6c:77:0f:8f:cf:2f,Finanzas,Ubuntu Server,16,2
+srv-0476,192.168.199.19,e4:bb:88:84:54:b8,Redes,Rocky Linux,8,8
+srv-0477,10.117.51.178,88:16:c1:8a:fd:b4,Sistemas,AlmaLinux,32,4
+srv-0478,10.121.105.204,bc:f9:41:41:b5:45,Soporte,AlmaLinux,64,16
+srv-0479,10.213.33.47,68:86:b1:68:dc:1d,Finanzas,Rocky Linux,16,2
+srv-0480,172.28.253.16,0c:ba:b4:4c:84:bc,Sistemas,Windows Server,64,2
+srv-0481,10.110.190.127,f4:f6:61:02:12:44,Finanzas,Ubuntu Server,16,16
+srv-0482,10.255.243.82,0a:0c:b3:1e:5b:64,Soporte,Debian,64,16
+srv-0483,10.183.167.118,5c:2d:8b:23:f8:c5,Redes,Windows Server,2,2
+srv-0484,172.28.125.77,02:80:a4:6f:1d:98,Soporte,Ubuntu Server,4,2
+srv-0485,10.156.120.217,2c:97:b5:96:68:fd,Sistemas,AlmaLinux,8,16
+srv-0486,172.30.25.27,1a:54:1e:85:13:4f,Desarrollo,Ubuntu Server,16,4
+srv-0487,10.147.240.105,00:fc:20:7c:d6:d9,Ciberseguridad,AlmaLinux,32,8
+srv-0488,192.168.96.133,50:d3:1c:57:a3:d7,Ciberseguridad,Ubuntu Server,4,8
+srv-0489,172.22.53.165,ee:d5:7d:a5:ed:58,Desarrollo,AlmaLinux,32,4
+srv-0490,192.168.214.14,06:61:4a:de:38:43,Finanzas,Windows Server,8,8
+srv-0491,192.168.97.209,2c:18:a7:6a:88:dc,Desarrollo,Rocky Linux,16,4
+srv-0492,10.62.124.217,74:11:3a:c4:34:dd,Soporte,Rocky Linux,64,2
+srv-0493,10.222.20.202,00:f4:c1:ea:7f:be,Redes,Windows Server,4,8
+srv-0494,10.105.249.195,68:c2:5e:ee:93:a2,Redes,AlmaLinux,16,16
+srv-0495,10.169.212.53,38:3c:81:fd:6b:3c,Ciberseguridad,Rocky Linux,64,8
+srv-0496,192.168.67.31,36:18:83:19:79:81,Ciberseguridad,Debian,64,8
+srv-0497,10.127.65.36,ca:e5:e3:ce:13:05,Ciberseguridad,Debian,2,2
+srv-0498,192.168.100.74,0c:eb:6b:37:61:ba,Desarrollo,AlmaLinux,4,8
+srv-0499,192.168.84.232,be:35:28:69:85:3f,Soporte,Debian,16,2
+srv-0500,10.246.43.202,a6:94:6e:85:5b:7e,Sistemas,Rocky Linux,2,4
+srv-0501,172.22.64.87,6c:76:57:2b:86:5c,Finanzas,Rocky Linux,2,4
+srv-0502,172.26.140.197,58:a6:7b:af:14:18,Soporte,Debian,32,2
+srv-0503,172.18.209.85,60:8d:25:a1:7e:82,Sistemas,Rocky Linux,8,2
+srv-0504,172.29.158.184,5e:35:e5:49:15:b2,Soporte,Windows Server,4,2
+srv-0505,172.16.182.107,20:c0:b7:08:78:15,Ciberseguridad,Rocky Linux,64,8
+srv-0506,192.168.125.30,60:e5:dd:3d:e0:99,Sistemas,Ubuntu Server,2,8
+srv-0507,10.242.88.255,20:42:77:2e:a3:ea,Redes,Windows Server,64,4
+srv-0508,172.17.231.141,cc:2f:26:24:87:93,Redes,Windows Server,32,16
+srv-0509,172.19.43.251,54:17:fd:49:cb:7e,Sistemas,AlmaLinux,16,8
+srv-0510,172.16.72.76,f0:d9:ff:a8:10:07,Desarrollo,Debian,64,4
+srv-0511,192.168.51.244,c8:4f:ba:4a:91:10,Sistemas,AlmaLinux,64,8
+srv-0512,10.183.202.125,f8:ff:3a:4a:47:c0,Redes,Rocky Linux,32,8
+srv-0513,192.168.181.73,ee:34:c1:b2:f5:cd,Sistemas,Debian,4,16
+srv-0514,192.168.41.129,32:4e:19:1d:6e:6d,Sistemas,AlmaLinux,2,16
+srv-0515,172.16.102.150,64:d3:42:31:fe:dd,Ciberseguridad,Debian,16,16
+srv-0516,10.154.72.207,d6:fb:fa:bc:c5:4f,Sistemas,Ubuntu Server,4,16
+srv-0517,192.168.192.137,4e:87:c1:ad:06:9f,Sistemas,Windows Server,64,2
+srv-0518,192.168.32.69,b8:f3:4d:b5:38:7f,Soporte,Windows Server,64,2
+srv-0519,192.168.20.178,b8:30:d5:cf:6d:46,Finanzas,Ubuntu Server,16,16
+srv-0520,10.253.136.65,ca:c7:f2:ef:4f:6f,Soporte,AlmaLinux,64,2
+srv-0521,172.16.113.237,96:c5:ce:91:7b:a7,Finanzas,Rocky Linux,64,2
+srv-0522,192.168.133.158,a0:bf:75:f5:a8:79,Soporte,Rocky Linux,64,16
+srv-0523,10.236.199.210,d6:97:b2:75:af:73,Sistemas,Debian,32,8
+srv-0524,10.101.22.175,50:6f:26:b2:43:5b,Desarrollo,AlmaLinux,8,2
+srv-0525,172.26.156.32,5e:05:7e:7e:7e:6a,Soporte,AlmaLinux,4,4
+srv-0526,10.113.82.221,a4:03:0a:cd:87:e2,Desarrollo,Debian,2,8
+srv-0527,192.168.34.87,8e:bd:89:c9:9b:14,Finanzas,Ubuntu Server,8,4
+srv-0528,192.168.216.146,58:1f:6c:5f:aa:a4,Soporte,AlmaLinux,16,4
+srv-0529,192.168.89.117,8c:1d:ff:cb:5c:fb,Finanzas,Debian,4,8
+srv-0530,192.168.118.20,b0:18:cd:06:a0:df,Ciberseguridad,Ubuntu Server,32,4
+srv-0531,192.168.199.214,10:cb:a7:eb:3b:a0,Finanzas,AlmaLinux,8,2
+srv-0532,172.31.116.51,76:b5:b4:cc:64:7f,Desarrollo,Windows Server,4,2
+srv-0533,10.199.75.116,6a:c0:e0:ba:c2:e2,Desarrollo,Debian,2,4
+srv-0534,10.229.97.251,3a:3f:7f:04:c9:55,Desarrollo,Ubuntu Server,2,8
+srv-0535,172.16.6.18,f0:fe:b1:25:f5:7c,Finanzas,Windows Server,8,2
+srv-0536,10.133.177.107,50:e0:9e:08:b2:be,Finanzas,Rocky Linux,64,16
+srv-0537,10.160.152.54,7a:4f:cf:ec:2d:66,Redes,Ubuntu Server,32,2
+srv-0538,192.168.196.20,24:8a:14:3a:e8:8c,Desarrollo,Debian,8,8
+srv-0539,10.118.55.250,32:2f:39:1b:06:8d,Soporte,Debian,4,4
+srv-0540,172.26.77.57,64:3d:9b:47:7d:b1,Soporte,Rocky Linux,32,2
+srv-0541,172.27.81.128,8a:fa:9d:dc:c3:7e,Soporte,Windows Server,64,4
+srv-0542,10.19.150.129,a2:3c:1a:eb:8d:9c,Sistemas,Rocky Linux,16,8
+srv-0543,10.74.15.148,d4:4d:03:34:7a:35,Finanzas,Ubuntu Server,32,4
+srv-0544,192.168.175.253,be:05:9d:c5:72:a3,Desarrollo,AlmaLinux,64,16
+srv-0545,10.125.98.154,ce:da:4e:39:e4:a5,Finanzas,Windows Server,32,16
+srv-0546,10.182.55.208,26:19:2c:6a:f5:01,Soporte,Debian,16,4
+srv-0547,10.64.19.52,b2:76:89:c1:c1:d9,Ciberseguridad,Windows Server,32,2
+srv-0548,10.35.222.187,90:04:92:ac:29:af,Ciberseguridad,Rocky Linux,32,16
+srv-0549,172.29.10.116,46:28:f1:cf:1c:e1,Finanzas,Rocky Linux,8,16
+srv-0550,10.58.117.218,be:06:d0:27:b8:23,Redes,AlmaLinux,4,8
+srv-0551,172.25.244.47,a6:be:06:3c:d0:07,Redes,Debian,64,8
+srv-0552,10.139.122.61,d0:d4:52:7c:a8:af,Redes,Ubuntu Server,2,4
+srv-0553,172.30.193.136,1e:52:5e:0c:dd:d2,Redes,AlmaLinux,4,2
+srv-0554,10.238.177.57,06:d2:41:3d:b3:9e,Sistemas,AlmaLinux,64,4
+srv-0555,172.22.15.91,e4:c4:23:0f:d6:f7,Redes,Debian,8,8
+srv-0556,172.28.72.226,88:6b:75:b9:a4:70,Ciberseguridad,Debian,64,2
+srv-0557,172.31.118.140,56:c5:52:a0:bd:b1,Redes,Ubuntu Server,32,16
+srv-0558,192.168.220.110,2e:7f:25:65:45:b5,Sistemas,Ubuntu Server,2,8
+srv-0559,172.25.196.246,00:90:17:8a:ef:d8,Ciberseguridad,Windows Server,32,2
+srv-0560,192.168.213.94,ae:26:4f:f9:9b:fe,Ciberseguridad,Windows Server,16,2
+srv-0561,10.198.166.227,3e:b9:c2:cf:b1:08,Sistemas,Rocky Linux,16,8
+srv-0562,172.21.97.215,f6:19:1e:31:42:e5,Finanzas,AlmaLinux,32,2
+srv-0563,172.16.5.192,90:c6:7d:1f:c3:16,Soporte,Ubuntu Server,64,16
+srv-0564,192.168.115.163,f2:8c:9f:27:f8:30,Desarrollo,Rocky Linux,4,2
+srv-0565,192.168.17.225,0e:2c:6e:c5:22:9f,Ciberseguridad,Ubuntu Server,8,2
+srv-0566,172.30.11.245,36:40:3d:d8:ed:6d,Soporte,Rocky Linux,16,4
+srv-0567,10.151.121.227,2a:c7:d2:fb:c9:58,Soporte,AlmaLinux,8,2
+srv-0568,172.28.10.16,70:5e:63:88:70:81,Soporte,Windows Server,4,4
+srv-0569,172.22.236.254,6a:ac:75:01:a0:b9,Sistemas,Rocky Linux,8,2
+srv-0570,192.168.42.204,70:ac:c6:69:4e:f1,Ciberseguridad,Debian,32,16
+srv-0571,10.6.167.99,84:82:42:53:36:b8,Soporte,Debian,2,2
+srv-0572,192.168.18.107,88:07:8c:8d:40:8f,Soporte,Windows Server,16,4
+srv-0573,172.19.222.144,9e:39:f6:ae:25:71,Desarrollo,Rocky Linux,8,16
+srv-0574,172.30.62.23,0a:b6:20:ce:0f:19,Soporte,AlmaLinux,64,4
+srv-0575,10.209.197.27,54:c0:f3:d9:ef:e3,Soporte,Debian,2,8
+srv-0576,172.29.178.222,bc:5f:80:db:c8:61,Soporte,Ubuntu Server,16,16
+srv-0577,192.168.41.54,78:79:5b:e1:40:34,Sistemas,AlmaLinux,16,4
+srv-0578,172.18.82.67,da:d2:48:32:e8:41,Finanzas,Debian,2,8
+srv-0579,10.52.79.42,e2:e3:2f:15:3c:be,Finanzas,Windows Server,4,4
+srv-0580,172.30.71.130,b4:d6:61:f6:39:fb,Ciberseguridad,Rocky Linux,16,8
+srv-0581,10.32.51.83,c4:e9:01:29:a8:be,Ciberseguridad,AlmaLinux,8,8
+srv-0582,10.150.20.193,fa:30:27:07:c3:a4,Redes,Rocky Linux,64,8
+srv-0583,192.168.117.163,f2:dd:d6:c3:6b:26,Redes,Rocky Linux,4,16
+srv-0584,192.168.57.34,34:5b:b1:43:54:65,Soporte,Windows Server,2,8
+srv-0585,192.168.93.176,6c:2c:1a:38:ff:e8,Redes,Debian,4,4
+srv-0586,10.79.211.87,c0:2d:6b:d4:89:4f,Finanzas,Ubuntu Server,32,4
+srv-0587,10.115.42.126,a6:79:12:20:3d:ea,Finanzas,Debian,2,8
+srv-0588,10.49.94.8,c8:98:14:37:30:df,Soporte,Windows Server,2,8
+srv-0589,192.168.174.73,84:ab:42:61:65:c0,Ciberseguridad,Ubuntu Server,64,8
+srv-0590,192.168.35.183,a4:30:b2:66:f0:72,Sistemas,AlmaLinux,32,16
+srv-0591,172.19.211.214,dc:75:5f:70:5f:32,Sistemas,Ubuntu Server,64,4
+srv-0592,192.168.92.0,e2:d3:2e:99:54:6c,Soporte,Ubuntu Server,64,8
+srv-0593,172.30.203.181,3e:6a:15:fd:21:65,Redes,Windows Server,16,8
+srv-0594,192.168.63.200,ec:25:e5:b0:1c:7e,Redes,Ubuntu Server,2,2
+srv-0595,192.168.4.147,cc:15:f6:21:76:8e,Redes,Ubuntu Server,16,2
+srv-0596,172.25.93.166,18:2b:5e:0b:08:4e,Redes,AlmaLinux,32,16
+srv-0597,10.47.72.247,ac:10:29:07:fa:b2,Sistemas,Debian,16,4
+srv-0598,10.172.96.233,30:d2:bf:af:b8:c4,Ciberseguridad,AlmaLinux,8,16
+srv-0599,172.27.240.79,1c:bd:a2:96:d0:b2,Desarrollo,AlmaLinux,64,4
+srv-0600,172.29.113.189,8c:73:e7:a2:7a:b1,Soporte,Debian,16,16
+srv-0601,192.168.137.149,76:0a:10:4d:20:3d,Ciberseguridad,Debian,2,4
+srv-0602,192.168.50.26,f8:88:ae:0f:8b:53,Redes,Rocky Linux,4,16
+srv-0603,192.168.17.178,06:03:7b:09:32:c8,Soporte,Ubuntu Server,64,16
+srv-0604,192.168.7.134,0a:80:39:49:be:4c,Redes,AlmaLinux,32,16
+srv-0605,172.28.160.18,f0:2e:bb:dd:a7:2e,Sistemas,Ubuntu Server,32,2
+srv-0606,172.25.120.208,0a:8f:b1:69:a9:c8,Ciberseguridad,Windows Server,16,8
+srv-0607,10.57.57.191,d6:00:d1:20:cf:66,Ciberseguridad,Windows Server,16,16
+srv-0608,192.168.152.3,74:4c:d7:92:ee:10,Sistemas,AlmaLinux,16,2
+srv-0609,172.31.19.65,d0:b4:da:11:f7:27,Sistemas,Windows Server,64,8
+srv-0610,192.168.72.112,e0:99:21:43:10:54,Finanzas,Debian,2,2
+srv-0611,192.168.211.237,86:0a:a4:4c:58:7c,Sistemas,Ubuntu Server,64,16
+srv-0612,172.26.249.200,1c:7d:41:3a:1d:97,Redes,Windows Server,4,4
+srv-0613,172.17.157.125,10:bb:10:8b:3f:7c,Finanzas,Windows Server,8,8
+srv-0614,10.56.241.147,f4:a3:03:6c:00:4e,Ciberseguridad,Rocky Linux,32,8
+srv-0615,10.24.107.210,5e:13:02:7c:ad:06,Soporte,Debian,16,8
+srv-0616,192.168.208.111,20:eb:5a:86:6f:7c,Finanzas,Windows Server,64,16
+srv-0617,10.14.185.172,8e:b2:5a:66:73:2e,Finanzas,AlmaLinux,2,16
+srv-0618,10.53.191.160,08:6b:cd:98:54:48,Desarrollo,Windows Server,64,16
+srv-0619,172.30.8.109,f8:a1:bd:41:7e:0f,Redes,AlmaLinux,4,2
+srv-0620,172.25.221.103,5a:94:54:ef:28:f0,Ciberseguridad,Debian,8,2
+srv-0621,10.169.94.21,8a:8e:b6:38:77:e1,Desarrollo,Ubuntu Server,16,16
+srv-0622,10.181.206.119,9c:71:3e:4e:63:f6,Redes,Windows Server,16,2
+srv-0623,10.176.170.151,52:3d:da:0a:6f:0a,Redes,Windows Server,8,8
+srv-0624,192.168.230.127,3e:3c:5c:6b:c9:01,Redes,Debian,64,8
+srv-0625,192.168.150.89,b2:9a:42:aa:ee:24,Redes,Rocky Linux,64,16
+srv-0626,192.168.161.174,42:4e:15:71:96:99,Sistemas,Rocky Linux,64,8
+srv-0627,172.17.206.175,04:35:3b:5d:01:6e,Desarrollo,Rocky Linux,64,8
+srv-0628,172.22.213.50,22:32:c4:ab:90:1f,Soporte,AlmaLinux,4,4
+srv-0629,172.23.75.98,cc:3a:5c:63:cb:f3,Redes,Debian,16,16
+srv-0630,192.168.158.45,b6:de:5b:b5:4d:e6,Redes,Windows Server,16,8
+srv-0631,172.18.215.66,28:09:4a:33:6c:33,Finanzas,AlmaLinux,32,2
+srv-0632,172.25.169.125,a2:21:cf:7c:79:08,Soporte,Rocky Linux,32,16
+srv-0633,10.236.36.70,68:6e:16:b8:00:d5,Sistemas,Rocky Linux,8,8
+srv-0634,10.237.207.108,74:b1:5c:7b:61:e6,Soporte,Ubuntu Server,4,16
+srv-0635,172.25.253.193,34:fe:cb:45:46:ce,Ciberseguridad,Windows Server,32,4
+srv-0636,172.16.80.15,88:6f:8b:66:41:e4,Soporte,Windows Server,8,16
+srv-0637,172.26.53.51,06:d3:cb:ba:96:e0,Desarrollo,Debian,4,16
+srv-0638,10.113.49.112,f8:6b:a3:6c:f2:7c,Sistemas,Ubuntu Server,32,2
+srv-0639,192.168.95.27,38:ce:5b:f3:9a:e3,Soporte,AlmaLinux,32,16
+srv-0640,10.248.217.123,ce:87:cc:c1:90:7c,Soporte,AlmaLinux,32,2
+srv-0641,172.30.20.127,10:e4:19:99:10:76,Redes,AlmaLinux,4,2
+srv-0642,10.110.77.220,aa:f2:32:f0:26:30,Soporte,AlmaLinux,64,4
+srv-0643,10.195.59.111,78:ca:29:e7:07:17,Desarrollo,Ubuntu Server,64,16
+srv-0644,10.75.151.79,3a:7b:55:bf:72:2f,Desarrollo,Debian,4,8
+srv-0645,10.75.146.191,34:62:af:34:a5:a2,Ciberseguridad,Ubuntu Server,32,8
+srv-0646,10.146.124.219,72:b1:94:70:9a:6d,Soporte,Rocky Linux,8,16
+srv-0647,172.22.154.5,dc:ef:8f:ec:dc:9d,Desarrollo,AlmaLinux,2,2
+srv-0648,10.196.160.166,f4:03:d7:04:7a:cb,Desarrollo,Debian,32,4
+srv-0649,192.168.201.15,e4:06:82:01:cd:bb,Finanzas,Windows Server,64,16
+srv-0650,10.16.32.101,ba:ab:69:0d:3c:c6,Sistemas,Debian,2,4
+srv-0651,192.168.140.198,6c:63:67:2f:1a:bb,Desarrollo,AlmaLinux,64,16
+srv-0652,192.168.183.65,ea:e9:26:77:b9:28,Sistemas,Ubuntu Server,2,2
+srv-0653,192.168.58.37,3c:4b:f7:0d:53:aa,Redes,Debian,64,8
+srv-0654,172.23.233.121,f8:55:7b:80:bf:df,Soporte,Debian,32,8
+srv-0655,172.18.58.35,58:60:67:ae:1c:b9,Finanzas,Windows Server,32,2
+srv-0656,10.178.143.80,30:ad:81:a9:0e:16,Finanzas,Rocky Linux,16,4
+srv-0657,172.26.165.74,76:ba:69:e8:72:21,Sistemas,AlmaLinux,2,4
+srv-0658,172.17.173.80,ba:b8:1e:55:d6:e5,Finanzas,AlmaLinux,4,8
+srv-0659,10.74.173.193,b6:1c:f8:02:52:ba,Sistemas,Windows Server,64,8
+srv-0660,172.17.175.82,68:22:a2:28:40:01,Redes,AlmaLinux,8,2
+srv-0661,10.216.132.176,54:27:c1:90:b5:26,Ciberseguridad,Ubuntu Server,2,8
+srv-0662,192.168.9.208,28:25:c0:5b:1a:67,Soporte,Rocky Linux,64,4
+srv-0663,172.24.196.48,c4:7b:52:1c:75:03,Sistemas,AlmaLinux,32,8
+srv-0664,10.103.57.247,0a:7d:b2:67:8f:8e,Redes,Windows Server,8,8
+srv-0665,192.168.174.44,c6:25:fb:bb:f1:f5,Ciberseguridad,Windows Server,8,4
+srv-0666,172.25.195.58,e2:76:20:6e:f7:40,Redes,Ubuntu Server,2,4
+srv-0667,10.38.234.100,2c:32:74:5c:4f:f6,Ciberseguridad,Ubuntu Server,16,4
+srv-0668,172.22.67.73,00:0e:66:36:1a:30,Soporte,AlmaLinux,32,4
+srv-0669,172.18.193.186,3a:e5:7d:57:42:c5,Ciberseguridad,Debian,4,2
+srv-0670,10.40.247.10,ba:66:3a:5e:76:2d,Redes,Debian,4,4
+srv-0671,172.20.137.145,9c:19:49:21:d7:85,Sistemas,Ubuntu Server,32,2
+srv-0672,172.21.61.220,08:3a:a3:b9:d7:f7,Desarrollo,Debian,64,16
+srv-0673,172.28.160.190,e6:7d:75:30:db:b7,Soporte,Windows Server,4,2
+srv-0674,192.168.253.21,b2:8e:7b:ab:95:be,Sistemas,Debian,32,8
+srv-0675,10.115.188.178,2a:d9:68:fe:d9:6e,Desarrollo,Rocky Linux,2,4
+srv-0676,172.24.68.65,f8:8a:43:2a:0c:95,Sistemas,Debian,2,2
+srv-0677,192.168.108.62,c8:ab:aa:8c:a6:d6,Ciberseguridad,Rocky Linux,8,8
+srv-0678,172.25.96.174,50:84:5d:e2:c8:40,Finanzas,Ubuntu Server,4,16
+srv-0679,192.168.131.139,c2:56:3b:48:ca:5d,Ciberseguridad,AlmaLinux,16,8
+srv-0680,192.168.125.42,8e:f4:30:ef:e2:29,Soporte,Rocky Linux,32,2
+srv-0681,10.239.62.101,d6:93:e4:09:63:1a,Redes,Rocky Linux,64,8
+srv-0682,192.168.96.29,54:4a:3d:1a:7c:52,Redes,Debian,2,16
+srv-0683,192.168.167.126,a8:b4:ff:f6:b0:cc,Desarrollo,Debian,64,2
+srv-0684,172.18.144.38,0a:35:24:b7:27:5e,Finanzas,AlmaLinux,4,4
+srv-0685,10.159.58.2,10:98:33:59:c9:86,Ciberseguridad,AlmaLinux,64,16
+srv-0686,172.29.81.9,4a:ca:e4:c0:9a:79,Finanzas,Debian,4,2
+srv-0687,192.168.0.219,18:5b:61:0c:ff:cd,Desarrollo,AlmaLinux,2,16
+srv-0688,10.175.39.69,20:85:0f:dc:7e:b3,Sistemas,Ubuntu Server,2,8
+srv-0689,172.22.135.99,9e:e0:2e:87:14:21,Desarrollo,Windows Server,16,16
+srv-0690,172.29.152.171,b8:f3:e2:fc:6b:59,Finanzas,Ubuntu Server,16,2
+srv-0691,192.168.154.216,ec:3b:1d:ea:18:d2,Redes,Ubuntu Server,4,4
+srv-0692,10.43.81.62,da:1e:80:04:c5:23,Finanzas,Windows Server,32,4
+srv-0693,192.168.24.198,5c:61:ce:52:03:01,Sistemas,AlmaLinux,64,8
+srv-0694,172.30.134.86,74:af:45:d4:e0:0b,Soporte,AlmaLinux,64,16
+srv-0695,10.75.116.21,76:e2:92:c0:99:7e,Finanzas,Debian,32,8
+srv-0696,10.5.124.251,54:01:8d:fb:3c:40,Soporte,Ubuntu Server,64,4
+srv-0697,172.24.71.120,f4:95:44:63:03:9e,Sistemas,Debian,64,2
+srv-0698,192.168.10.27,be:e8:ac:05:24:08,Finanzas,AlmaLinux,64,2
+srv-0699,192.168.7.5,28:7a:af:55:f8:a5,Redes,Rocky Linux,16,8
+srv-0700,192.168.54.6,92:52:66:f0:23:e6,Soporte,AlmaLinux,8,2
+srv-0701,192.168.129.28,94:89:af:05:30:7c,Desarrollo,Ubuntu Server,32,8
+srv-0702,172.24.21.102,80:c9:6d:dc:cf:71,Soporte,Debian,32,8
+srv-0703,10.217.222.85,96:24:01:13:b3:ff,Redes,Ubuntu Server,64,8
+srv-0704,192.168.149.54,a8:31:a4:35:3f:98,Finanzas,AlmaLinux,16,2
+srv-0705,172.28.170.179,2c:11:c2:a9:0b:59,Sistemas,AlmaLinux,16,16
+srv-0706,172.24.101.117,80:3f:06:5c:1f:59,Desarrollo,Windows Server,4,4
+srv-0707,172.23.231.220,64:7f:86:e7:57:13,Soporte,Rocky Linux,32,2
+srv-0708,172.23.132.245,34:f9:a2:82:93:83,Sistemas,Windows Server,4,2
+srv-0709,192.168.102.50,42:8f:41:e9:6b:50,Finanzas,Windows Server,2,8
+srv-0710,172.26.251.209,82:fa:92:f5:3c:72,Finanzas,AlmaLinux,16,16
+srv-0711,172.19.215.197,60:37:b0:24:3a:d3,Desarrollo,Ubuntu Server,8,8
+srv-0712,10.120.81.140,ea:53:58:19:ca:93,Ciberseguridad,Rocky Linux,4,2
+srv-0713,192.168.187.79,ac:d8:3a:b4:39:50,Redes,Rocky Linux,4,4
+srv-0714,10.148.148.216,cc:6e:fe:78:57:2f,Redes,Debian,4,8
+srv-0715,172.25.60.28,6e:e7:fb:d2:f0:37,Redes,Debian,64,4
+srv-0716,192.168.73.253,3e:07:4a:55:41:68,Finanzas,Rocky Linux,8,2
+srv-0717,192.168.252.18,88:81:eb:8e:9e:c9,Desarrollo,AlmaLinux,8,2
+srv-0718,10.70.65.129,f2:f5:b1:07:60:d1,Sistemas,Rocky Linux,32,2
+srv-0719,10.23.100.184,f4:c4:af:61:ec:eb,Desarrollo,Ubuntu Server,8,2
+srv-0720,172.19.166.8,64:0f:9d:84:fc:8d,Sistemas,Windows Server,2,2
+srv-0721,10.37.106.51,00:22:e3:86:03:b2,Soporte,Windows Server,32,16
+srv-0722,10.19.27.236,f6:80:13:c5:fb:14,Desarrollo,Rocky Linux,2,16
+srv-0723,192.168.126.164,42:3e:52:a8:8b:cd,Desarrollo,Ubuntu Server,2,4
+srv-0724,172.30.169.176,40:18:d3:1d:24:12,Ciberseguridad,Ubuntu Server,8,8
+srv-0725,10.67.90.72,bc:d7:ff:34:69:7a,Desarrollo,AlmaLinux,4,4
+srv-0726,192.168.92.196,44:47:c3:b8:ea:3e,Desarrollo,Windows Server,16,16
+srv-0727,10.43.21.175,7a:dd:e4:50:2f:4c,Sistemas,Ubuntu Server,64,8
+srv-0728,10.246.219.72,32:69:0c:ed:b7:e0,Redes,AlmaLinux,8,16
+srv-0729,192.168.48.141,8e:bd:72:0e:2b:db,Redes,AlmaLinux,4,4
+srv-0730,192.168.186.118,5e:7e:de:aa:4b:b8,Redes,Ubuntu Server,4,4
+srv-0731,172.29.222.4,bc:ae:42:0a:0a:66,Soporte,Windows Server,32,2
+srv-0732,10.179.227.223,9e:59:9b:66:07:8f,Desarrollo,Ubuntu Server,8,2
+srv-0733,192.168.123.31,c0:ab:24:57:2f:cd,Finanzas,Rocky Linux,8,4
+srv-0734,10.131.248.172,34:23:88:41:d4:5c,Finanzas,Ubuntu Server,8,2
+srv-0735,172.25.178.194,b6:8e:89:a8:e0:e5,Soporte,Debian,64,4
+srv-0736,172.31.235.154,48:2c:a0:56:54:4e,Desarrollo,AlmaLinux,4,2
+srv-0737,10.29.152.70,f4:e1:d1:11:9b:c0,Ciberseguridad,Rocky Linux,2,2
+srv-0738,172.23.182.54,a6:47:e2:45:2a:5b,Desarrollo,AlmaLinux,16,2
+srv-0739,10.252.169.57,4c:9a:3f:80:18:87,Finanzas,AlmaLinux,16,16
+srv-0740,10.137.130.35,6c:b1:14:3b:d1:d0,Finanzas,Windows Server,16,8
+srv-0741,172.18.186.39,56:76:ca:11:aa:5e,Ciberseguridad,Windows Server,8,4
+srv-0742,192.168.217.68,ec:fd:48:10:f9:82,Ciberseguridad,Debian,32,8
+srv-0743,172.28.206.33,3a:32:ca:ec:f3:18,Finanzas,Rocky Linux,2,8
+srv-0744,172.29.225.95,98:9e:08:61:14:b2,Ciberseguridad,AlmaLinux,8,16
+srv-0745,172.31.38.136,ce:b2:40:4a:f0:e0,Ciberseguridad,Rocky Linux,32,8
+srv-0746,192.168.157.123,a0:2c:16:dd:15:9c,Desarrollo,Windows Server,2,2
+srv-0747,10.227.244.250,ce:05:e1:1c:7d:c0,Redes,Windows Server,32,2
+srv-0748,172.25.97.151,a8:b5:a1:cf:33:c9,Sistemas,Rocky Linux,64,8
+srv-0749,192.168.70.71,5a:fe:a7:1d:36:60,Redes,Rocky Linux,2,2
+srv-0750,172.27.213.176,f4:ed:25:24:8c:65,Redes,Windows Server,32,4
+srv-0751,10.227.237.81,16:48:f2:d9:12:af,Soporte,AlmaLinux,16,2
+srv-0752,172.30.206.161,68:10:bd:ca:5f:41,Ciberseguridad,Debian,4,2
+srv-0753,172.26.102.211,ca:0c:66:fc:c6:3b,Soporte,AlmaLinux,2,4
+srv-0754,172.28.227.242,a0:3e:d5:a0:95:51,Redes,Ubuntu Server,32,2
+srv-0755,192.168.22.149,7e:b8:be:c7:ed:f1,Ciberseguridad,AlmaLinux,32,2
+srv-0756,192.168.153.3,58:ac:22:23:75:30,Ciberseguridad,Rocky Linux,4,4
+srv-0757,10.93.150.77,04:7e:13:78:56:12,Finanzas,Ubuntu Server,8,16
+srv-0758,10.187.46.116,92:bb:fe:21:21:1a,Desarrollo,Windows Server,8,8
+srv-0759,172.23.203.18,78:09:1a:3c:7b:fc,Finanzas,Ubuntu Server,8,8
+srv-0760,192.168.100.164,dc:cb:ab:f4:92:6e,Sistemas,AlmaLinux,16,16
+srv-0761,192.168.178.219,b6:0f:ac:70:1d:a6,Redes,Ubuntu Server,8,16
+srv-0762,10.90.123.25,4a:d3:d9:71:37:1b,Ciberseguridad,Debian,2,16
+srv-0763,10.153.65.112,a2:d8:94:db:ba:63,Soporte,Debian,8,2
+srv-0764,192.168.37.82,70:91:e2:05:66:36,Soporte,Rocky Linux,8,8
+srv-0765,172.27.157.177,2a:f7:db:59:05:47,Redes,Rocky Linux,4,16
+srv-0766,172.23.222.253,14:fd:c9:83:d7:9f,Finanzas,AlmaLinux,64,4
+srv-0767,10.252.110.234,04:f2:e9:a6:d8:ed,Finanzas,Debian,4,2
+srv-0768,172.21.86.2,50:de:fa:2a:28:4f,Finanzas,Ubuntu Server,32,4
+srv-0769,192.168.31.162,b8:1c:fe:89:5e:43,Sistemas,Debian,64,2
+srv-0770,172.17.131.146,9e:40:99:f8:3a:d9,Finanzas,AlmaLinux,4,8
+srv-0771,172.31.97.112,04:45:0b:70:b3:6a,Redes,Debian,32,4
+srv-0772,172.26.217.37,52:d3:65:4c:74:6f,Redes,Windows Server,16,2
+srv-0773,10.45.30.20,ce:6f:53:0b:b5:6b,Soporte,AlmaLinux,16,8
+srv-0774,192.168.72.64,7c:19:fe:06:b1:81,Soporte,AlmaLinux,4,16
+srv-0775,172.18.103.63,84:1a:26:94:6c:fa,Finanzas,Windows Server,32,2
+srv-0776,172.18.211.193,38:fc:34:f4:de:73,Sistemas,Debian,4,4
+srv-0777,192.168.218.39,50:4d:1e:63:88:86,Soporte,Rocky Linux,16,4
+srv-0778,10.71.53.130,e0:4a:dd:9f:87:b3,Sistemas,Debian,2,2
+srv-0779,10.248.53.138,72:00:6d:25:a9:c8,Desarrollo,Ubuntu Server,4,8
+srv-0780,10.191.111.168,40:fa:0e:39:a9:22,Desarrollo,Debian,8,4
+srv-0781,192.168.3.184,38:52:ef:7c:0b:83,Soporte,Debian,4,4
+srv-0782,10.212.47.207,5c:6c:ea:c2:40:15,Soporte,Windows Server,64,16
+srv-0783,172.24.110.119,5e:0a:30:ff:8e:55,Sistemas,AlmaLinux,8,2
+srv-0784,192.168.173.192,cc:ab:21:1d:11:a4,Desarrollo,Rocky Linux,2,16
+srv-0785,192.168.63.56,b4:69:e2:13:d0:43,Ciberseguridad,Rocky Linux,4,2
+srv-0786,192.168.238.103,34:a4:a9:e0:47:50,Redes,Rocky Linux,2,2
+srv-0787,10.230.95.245,30:be:d4:5d:af:33,Finanzas,Windows Server,64,2
+srv-0788,172.20.158.120,98:af:49:19:96:03,Desarrollo,Debian,2,8
+srv-0789,10.95.86.145,96:ce:65:8f:0a:31,Soporte,Windows Server,2,8
+srv-0790,10.91.65.156,e2:a2:97:96:cb:a0,Finanzas,Windows Server,4,16
+srv-0791,192.168.117.113,6c:0d:6e:6f:d9:4d,Soporte,AlmaLinux,16,2
+srv-0792,10.157.255.126,88:81:66:97:58:89,Redes,Debian,32,2
+srv-0793,10.254.109.136,48:5e:b4:eb:05:2a,Sistemas,Ubuntu Server,32,8
+srv-0794,10.75.235.222,b6:af:6d:2c:a0:45,Ciberseguridad,Ubuntu Server,16,2
+srv-0795,172.25.3.168,12:2d:4e:23:3c:0e,Soporte,AlmaLinux,64,16
+srv-0796,192.168.123.60,2e:f8:0d:96:ae:26,Finanzas,Debian,16,8
+srv-0797,172.25.51.18,0a:33:b4:12:3b:7b,Desarrollo,Rocky Linux,2,2
+srv-0798,192.168.201.62,48:23:8d:24:3b:15,Ciberseguridad,Windows Server,8,2
+srv-0799,192.168.61.48,b4:8f:b5:8c:ab:82,Ciberseguridad,Debian,4,4
+srv-0800,172.28.235.161,7e:45:27:3a:86:68,Sistemas,Ubuntu Server,4,8
+srv-0801,10.94.88.103,c6:c8:30:9e:6a:8b,Redes,AlmaLinux,4,8
+srv-0802,192.168.127.117,f0:6a:73:70:82:17,Soporte,Rocky Linux,64,16
+srv-0803,172.16.97.44,2c:06:de:e9:be:1e,Redes,Ubuntu Server,16,16
+srv-0804,10.249.46.241,96:27:22:72:cf:d7,Redes,Windows Server,64,2
+srv-0805,10.3.58.226,de:2c:07:0f:c4:e3,Finanzas,Debian,64,2
+srv-0806,10.216.212.239,de:e2:5e:60:8c:6a,Finanzas,Windows Server,2,2
+srv-0807,192.168.32.93,74:5e:47:85:65:63,Sistemas,Debian,8,8
+srv-0808,192.168.149.66,fc:6b:cb:aa:d5:86,Ciberseguridad,Debian,8,8
+srv-0809,172.27.22.200,16:42:6c:bd:59:d6,Finanzas,Rocky Linux,8,2
+srv-0810,192.168.128.75,7c:6c:a2:6f:76:71,Desarrollo,AlmaLinux,32,8
+srv-0811,172.29.125.2,94:9e:91:05:e9:de,Redes,AlmaLinux,64,8
+srv-0812,192.168.42.181,4a:d5:23:8f:ca:ed,Ciberseguridad,Ubuntu Server,4,2
+srv-0813,172.26.62.252,0e:cc:1d:c1:65:00,Desarrollo,Debian,4,4
+srv-0814,172.24.97.84,5e:66:30:2d:08:c5,Sistemas,Ubuntu Server,16,16
+srv-0815,10.84.25.66,ae:57:82:11:c8:86,Desarrollo,Debian,32,2
+srv-0816,10.92.35.157,c6:e3:ed:5c:c6:83,Desarrollo,Windows Server,64,2
+srv-0817,192.168.149.44,b8:16:30:53:ab:18,Soporte,Ubuntu Server,16,4
+srv-0818,172.26.236.197,08:02:1b:cf:db:71,Desarrollo,AlmaLinux,16,8
+srv-0819,10.184.66.10,36:35:79:4d:5f:88,Finanzas,Debian,64,4
+srv-0820,192.168.175.98,a8:f8:ef:8a:a6:38,Ciberseguridad,Rocky Linux,64,4
+srv-0821,192.168.114.114,7c:12:28:b9:3e:68,Desarrollo,Rocky Linux,32,2
+srv-0822,192.168.173.15,fc:20:c0:92:ce:bd,Redes,Debian,16,2
+srv-0823,172.22.230.87,00:f0:ec:ba:6e:43,Desarrollo,Windows Server,4,8
+srv-0824,192.168.131.57,b4:a4:0c:69:4a:14,Finanzas,Debian,16,2
+srv-0825,172.24.15.104,cc:ee:21:7c:89:c6,Ciberseguridad,Ubuntu Server,2,16
+srv-0826,10.99.108.47,7e:38:8b:8b:8b:b2,Ciberseguridad,Rocky Linux,32,8
+srv-0827,192.168.152.195,bc:56:d3:b5:00:ce,Soporte,Debian,2,4
+srv-0828,192.168.143.167,30:e2:5d:23:80:ee,Redes,Rocky Linux,2,8
+srv-0829,192.168.120.166,4a:07:a0:62:b0:bc,Sistemas,Debian,2,16
+srv-0830,192.168.159.172,a4:29:bc:14:a3:5f,Redes,Windows Server,64,8
+srv-0831,192.168.194.12,e2:82:ec:47:ea:58,Soporte,Ubuntu Server,16,4
+srv-0832,192.168.207.144,24:9f:c1:d8:0b:18,Finanzas,Ubuntu Server,64,2
+srv-0833,10.96.246.70,ce:54:40:25:3e:c4,Ciberseguridad,Rocky Linux,16,4
+srv-0834,172.17.81.46,ec:06:10:f7:43:63,Finanzas,Rocky Linux,32,16
+srv-0835,172.16.30.232,b6:5f:eb:9d:08:cd,Finanzas,Ubuntu Server,4,4
+srv-0836,192.168.178.31,f2:85:f1:2c:f9:6c,Finanzas,Ubuntu Server,64,4
+srv-0837,192.168.51.128,94:af:d9:9b:cc:3e,Finanzas,AlmaLinux,2,2
+srv-0838,172.26.115.174,7a:33:cd:f3:b9:a4,Redes,Ubuntu Server,2,8
+srv-0839,172.29.37.126,dc:f3:3b:2d:61:34,Ciberseguridad,Ubuntu Server,4,8
+srv-0840,10.188.11.184,1a:f0:1f:75:71:78,Ciberseguridad,AlmaLinux,64,8
+srv-0841,10.40.101.245,70:d9:0e:e0:ac:dc,Desarrollo,AlmaLinux,4,2
+srv-0842,10.29.80.104,ee:d0:95:b1:ab:cc,Finanzas,Ubuntu Server,4,8
+srv-0843,172.24.56.60,d2:b7:3b:43:64:89,Redes,Debian,16,8
+srv-0844,192.168.179.211,16:3f:8f:c6:eb:37,Desarrollo,Rocky Linux,8,4
+srv-0845,172.25.229.49,f0:1a:49:98:9f:ce,Sistemas,Windows Server,64,16
+srv-0846,172.17.8.134,7a:f4:23:e1:0a:00,Desarrollo,AlmaLinux,2,2
+srv-0847,172.23.206.116,3a:37:38:44:35:8f,Sistemas,Windows Server,8,4
+srv-0848,10.236.104.211,5e:db:49:64:24:b9,Ciberseguridad,Rocky Linux,2,8
+srv-0849,192.168.224.203,c0:b1:28:03:cf:65,Sistemas,Windows Server,32,4
+srv-0850,172.21.142.90,72:9e:0f:23:01:d9,Soporte,Debian,32,8
+srv-0851,172.24.112.33,38:83:61:1c:78:71,Redes,AlmaLinux,16,16
+srv-0852,10.206.28.45,cc:19:dc:17:1b:e4,Redes,Windows Server,16,8
+srv-0853,172.18.215.122,c2:72:3b:5c:d8:05,Redes,Ubuntu Server,32,8
+srv-0854,10.251.55.219,78:0e:7e:6a:ce:d0,Finanzas,Windows Server,2,16
+srv-0855,172.29.13.217,44:5a:e5:67:f3:30,Sistemas,Ubuntu Server,4,4
+srv-0856,192.168.58.237,88:f4:07:07:02:9d,Ciberseguridad,Ubuntu Server,8,2
+srv-0857,172.28.22.24,6e:f5:4c:b9:aa:42,Sistemas,Rocky Linux,8,8
+srv-0858,10.122.151.241,08:93:ae:c5:1b:d1,Soporte,Rocky Linux,16,2
+srv-0859,10.193.59.104,ea:ad:99:e7:f4:17,Redes,Debian,64,2
+srv-0860,10.7.101.92,c8:c2:a9:cf:a9:73,Redes,Windows Server,2,4
+srv-0861,172.23.232.77,98:18:87:1c:04:94,Desarrollo,Windows Server,2,2
+srv-0862,192.168.8.182,64:a0:a5:c9:19:86,Soporte,Windows Server,32,4
+srv-0863,192.168.143.129,3a:44:4c:6e:85:db,Ciberseguridad,AlmaLinux,8,4
+srv-0864,10.231.161.6,64:b2:32:f5:76:c3,Desarrollo,Debian,8,2
+srv-0865,10.45.150.191,e4:43:86:7a:cb:0a,Ciberseguridad,AlmaLinux,2,8
+srv-0866,10.163.233.92,28:12:84:ba:93:3c,Ciberseguridad,Rocky Linux,64,16
+srv-0867,10.125.103.247,50:09:99:99:2d:00,Soporte,AlmaLinux,2,8
+srv-0868,10.203.228.148,da:1a:26:13:2c:9b,Redes,Debian,8,8
+srv-0869,192.168.83.120,0a:41:ab:34:03:13,Desarrollo,Debian,32,16
+srv-0870,192.168.3.34,3e:c0:25:32:81:fb,Ciberseguridad,Ubuntu Server,16,4
+srv-0871,10.220.167.92,30:76:71:93:f8:59,Desarrollo,Rocky Linux,32,2
+srv-0872,10.224.77.180,7a:f0:b2:f0:39:db,Redes,Ubuntu Server,2,2
+srv-0873,172.21.12.79,1c:c5:ee:2b:9e:0f,Finanzas,Debian,64,4
+srv-0874,192.168.92.40,da:6d:85:15:46:4d,Finanzas,Rocky Linux,4,16
+srv-0875,10.16.240.124,50:63:60:8c:3c:51,Ciberseguridad,Debian,64,8
+srv-0876,172.22.206.121,f0:78:de:df:b9:59,Desarrollo,Debian,64,16
+srv-0877,10.111.189.66,24:91:07:b7:f4:b2,Finanzas,Debian,8,8
+srv-0878,172.20.221.172,ca:b4:d1:38:96:bc,Sistemas,Rocky Linux,16,4
+srv-0879,172.25.182.145,a2:c3:60:b5:8a:00,Desarrollo,Debian,2,8
+srv-0880,10.155.124.100,ee:63:19:e7:e1:97,Finanzas,Rocky Linux,4,4
+srv-0881,10.129.31.2,60:86:e3:ff:aa:d7,Sistemas,Windows Server,32,8
+srv-0882,10.106.104.0,c6:c8:a7:80:b7:1a,Ciberseguridad,Ubuntu Server,64,8
+srv-0883,192.168.54.215,1a:4b:0c:98:0b:db,Redes,Ubuntu Server,2,4
+srv-0884,172.30.203.116,b0:a6:7c:74:94:ba,Sistemas,Rocky Linux,16,4
+srv-0885,10.222.14.21,02:79:a9:dd:ad:db,Finanzas,Rocky Linux,32,4
+srv-0886,192.168.44.96,0a:bb:1c:3d:81:68,Sistemas,Rocky Linux,16,16
+srv-0887,192.168.79.78,96:0e:a7:26:64:ba,Redes,Ubuntu Server,8,2
+srv-0888,10.60.199.37,8e:e9:7a:36:7c:77,Desarrollo,Debian,4,8
+srv-0889,10.50.164.155,9e:93:f1:3d:1b:ec,Finanzas,Debian,8,8
+srv-0890,192.168.44.136,5a:64:be:36:bd:2f,Soporte,Rocky Linux,64,4
+srv-0891,10.249.85.111,8e:33:71:b9:95:ab,Redes,Windows Server,4,2
+srv-0892,10.247.82.10,40:a0:4b:1c:48:e8,Desarrollo,AlmaLinux,8,4
+srv-0893,172.21.24.54,f4:c0:fa:fc:71:50,Ciberseguridad,AlmaLinux,2,4
+srv-0894,192.168.185.232,82:ad:3b:64:30:35,Desarrollo,Windows Server,2,2
+srv-0895,10.165.141.108,38:4d:95:b6:98:27,Desarrollo,Windows Server,2,4
+srv-0896,10.187.73.239,1e:fd:84:54:d6:b2,Sistemas,Ubuntu Server,64,8
+srv-0897,10.167.233.110,58:94:72:71:9f:16,Redes,Windows Server,64,16
+srv-0898,172.24.24.105,d8:c9:2d:65:17:70,Redes,AlmaLinux,16,16
+srv-0899,172.23.16.113,74:87:ed:31:1c:bf,Redes,Ubuntu Server,2,2
+srv-0900,10.206.170.44,14:1a:ca:ba:ff:45,Sistemas,Windows Server,8,16
+srv-0901,10.0.5.58,fc:d9:04:9c:96:da,Redes,Rocky Linux,2,2
+srv-0902,192.168.41.252,72:82:20:c9:88:94,Soporte,Debian,4,8
+srv-0903,192.168.245.229,5c:c4:ed:b6:5b:d8,Desarrollo,AlmaLinux,64,2
+srv-0904,172.23.114.9,26:4b:77:9f:6f:71,Sistemas,Rocky Linux,64,16
+srv-0905,192.168.156.131,64:30:3f:7d:ad:c1,Redes,Rocky Linux,4,8
+srv-0906,172.29.115.110,70:c2:b4:ce:ce:cf,Soporte,Debian,32,16
+srv-0907,10.91.99.36,62:23:69:54:8b:ab,Ciberseguridad,Ubuntu Server,16,4
+srv-0908,172.21.138.77,68:f5:d7:3d:6d:39,Finanzas,Debian,16,4
+srv-0909,192.168.35.201,40:2b:4f:18:14:b6,Ciberseguridad,AlmaLinux,4,2
+srv-0910,10.5.93.4,9c:67:87:18:f2:5f,Soporte,AlmaLinux,64,16
+srv-0911,172.28.184.7,2c:72:68:ce:34:fc,Finanzas,AlmaLinux,32,16
+srv-0912,10.174.148.166,ca:a6:22:ac:10:1a,Redes,Ubuntu Server,2,8
+srv-0913,172.21.226.162,1a:c4:b9:c4:04:a2,Ciberseguridad,Rocky Linux,4,8
+srv-0914,172.31.207.22,6e:9b:ce:b0:79:27,Soporte,Rocky Linux,64,16
+srv-0915,192.168.159.110,20:11:ec:6f:03:75,Finanzas,Ubuntu Server,64,4
+srv-0916,172.29.122.127,2e:6f:2c:07:54:86,Redes,Ubuntu Server,64,16
+srv-0917,192.168.242.244,be:d0:66:e3:0b:ed,Soporte,Windows Server,8,16
+srv-0918,10.220.21.17,f6:7b:27:7c:f5:21,Sistemas,Windows Server,32,16
+srv-0919,192.168.182.212,16:c6:4a:1d:0f:5c,Ciberseguridad,Rocky Linux,8,4
+srv-0920,172.29.53.115,dc:26:4e:a7:d0:63,Ciberseguridad,Debian,4,2
+srv-0921,10.252.193.129,10:0b:87:f2:8a:89,Finanzas,Debian,2,4
+srv-0922,172.26.1.177,1a:1f:c9:04:17:d5,Redes,Windows Server,4,8
+srv-0923,192.168.153.229,f2:06:a3:fb:e8:f6,Soporte,Debian,2,8
+srv-0924,10.15.95.194,ae:e7:9f:48:37:75,Ciberseguridad,Windows Server,8,16
+srv-0925,172.22.235.130,28:35:19:62:a8:9b,Soporte,Rocky Linux,2,4
+srv-0926,192.168.154.197,0a:c6:8c:b2:b7:5b,Ciberseguridad,AlmaLinux,2,16
+srv-0927,192.168.23.89,da:57:6b:18:ab:d3,Finanzas,AlmaLinux,16,8
+srv-0928,192.168.215.49,7a:f0:f6:27:72:b6,Redes,AlmaLinux,8,16
+srv-0929,172.17.140.83,bc:d0:64:71:13:a1,Soporte,Windows Server,8,2
+srv-0930,10.8.195.178,3e:01:aa:42:4d:89,Redes,Rocky Linux,8,4
+srv-0931,10.71.29.107,68:ae:a1:54:8f:98,Finanzas,Ubuntu Server,2,16
+srv-0932,172.16.173.214,34:95:0e:34:5d:d9,Ciberseguridad,Rocky Linux,8,16
+srv-0933,192.168.165.95,46:cd:1d:1a:60:0b,Redes,Debian,4,16
+srv-0934,172.29.228.211,06:3f:46:b3:eb:31,Finanzas,Ubuntu Server,16,16
+srv-0935,10.195.85.151,32:a2:40:3a:8d:d0,Sistemas,Rocky Linux,2,4
+srv-0936,172.20.188.178,3c:33:58:a8:e9:88,Desarrollo,Debian,16,2
+srv-0937,192.168.183.119,56:ea:29:61:93:87,Soporte,Debian,8,4
+srv-0938,192.168.230.101,70:18:01:8f:57:16,Soporte,Ubuntu Server,32,8
+srv-0939,192.168.62.113,a4:8b:8c:eb:62:95,Finanzas,Windows Server,16,16
+srv-0940,172.26.245.76,5e:d2:7a:28:41:32,Desarrollo,Debian,4,2
+srv-0941,192.168.72.137,3a:0d:b4:90:ca:0e,Desarrollo,Windows Server,8,16
+srv-0942,10.57.201.10,0c:d9:cd:d5:8f:de,Ciberseguridad,Debian,8,8
+srv-0943,192.168.45.212,ce:88:65:d9:87:c5,Ciberseguridad,Rocky Linux,64,2
+srv-0944,10.227.27.104,92:05:13:ee:bc:67,Finanzas,Rocky Linux,16,16
+srv-0945,192.168.157.11,28:26:01:e9:2c:bb,Ciberseguridad,AlmaLinux,2,8
+srv-0946,10.153.86.2,2e:89:88:a2:5e:fa,Ciberseguridad,Debian,64,8
+srv-0947,10.90.145.109,74:5e:01:66:f0:a1,Redes,Ubuntu Server,2,2
+srv-0948,172.29.186.139,96:06:8a:2b:28:23,Desarrollo,AlmaLinux,32,8
+srv-0949,192.168.225.34,02:9b:a4:39:09:ad,Soporte,AlmaLinux,4,16
+srv-0950,172.25.132.96,70:06:4f:73:ee:fb,Redes,AlmaLinux,4,2
+srv-0951,192.168.5.240,92:1d:7c:ca:52:66,Finanzas,Rocky Linux,64,2
+srv-0952,172.28.230.62,0e:31:86:59:45:35,Redes,AlmaLinux,32,4
+srv-0953,192.168.10.223,c8:03:37:3f:ec:81,Soporte,Rocky Linux,16,16
+srv-0954,172.30.132.207,5a:1e:3d:57:cd:5a,Redes,Rocky Linux,64,4
+srv-0955,10.90.29.175,d0:96:3d:94:6a:0d,Ciberseguridad,AlmaLinux,4,4
+srv-0956,192.168.200.224,b2:08:1c:03:71:bf,Finanzas,Debian,8,4
+srv-0957,192.168.157.112,1a:5c:eb:72:06:db,Soporte,AlmaLinux,16,16
+srv-0958,10.15.222.136,86:7b:6f:41:c0:2a,Soporte,Windows Server,64,2
+srv-0959,10.172.165.129,e4:05:5e:71:38:42,Redes,Rocky Linux,4,2
+srv-0960,192.168.2.85,0a:62:31:68:9a:54,Sistemas,Windows Server,4,4
+srv-0961,172.23.212.63,84:c5:50:18:96:70,Soporte,Debian,32,16
+srv-0962,192.168.223.226,1e:1d:e4:33:28:fb,Desarrollo,Windows Server,64,16
+srv-0963,172.25.198.96,ac:d1:ed:44:3b:43,Redes,Rocky Linux,32,4
+srv-0964,10.239.234.104,18:f3:47:ec:51:1b,Soporte,Rocky Linux,16,4
+srv-0965,10.35.83.26,2a:be:85:19:55:a9,Soporte,Ubuntu Server,2,4
+srv-0966,172.16.217.91,1c:08:5a:78:d3:a1,Redes,Rocky Linux,8,16
+srv-0967,172.21.28.44,46:56:88:f8:ed:7a,Sistemas,Windows Server,32,4
+srv-0968,192.168.241.147,6e:0e:6f:16:0d:1c,Ciberseguridad,Debian,32,2
+srv-0969,10.141.206.84,5a:f1:5e:84:e0:fb,Redes,Windows Server,64,8
+srv-0970,172.24.185.175,00:cc:6a:06:e0:a7,Soporte,Debian,4,4
+srv-0971,192.168.24.11,42:b5:42:39:56:76,Finanzas,AlmaLinux,2,16
+srv-0972,172.20.143.183,e4:3d:7b:dd:dc:8a,Soporte,Debian,4,4
+srv-0973,10.212.18.63,9e:f9:46:96:46:e2,Finanzas,Rocky Linux,8,16
+srv-0974,192.168.152.41,14:42:ae:2f:88:df,Finanzas,Rocky Linux,64,8
+srv-0975,192.168.220.76,48:f3:b4:88:88:41,Redes,Debian,8,8
+srv-0976,172.26.87.219,e2:42:73:49:f3:a3,Finanzas,Rocky Linux,8,2
+srv-0977,10.242.166.70,76:c6:b0:ea:09:84,Sistemas,Ubuntu Server,8,4
+srv-0978,172.28.244.31,c2:01:3e:a4:20:39,Ciberseguridad,Windows Server,64,2
+srv-0979,192.168.210.120,f8:36:ee:52:e6:3a,Sistemas,Rocky Linux,8,2
+srv-0980,192.168.141.222,28:7e:de:2e:6d:40,Soporte,Rocky Linux,8,16
+srv-0981,172.29.89.214,f4:09:f8:57:22:5e,Sistemas,Ubuntu Server,64,4
+srv-0982,10.125.117.97,a6:a0:8c:87:4d:9e,Ciberseguridad,Ubuntu Server,16,4
+srv-0983,172.24.113.56,0c:1a:0e:94:cb:49,Redes,Debian,2,16
+srv-0984,10.219.174.92,06:bd:31:9c:ad:53,Desarrollo,AlmaLinux,64,8
+srv-0985,172.29.170.231,04:db:9c:a4:e4:e5,Soporte,AlmaLinux,2,16
+srv-0986,192.168.91.234,94:7e:99:26:02:79,Finanzas,Rocky Linux,4,2
+srv-0987,172.29.133.168,56:7a:9e:ab:88:6b,Desarrollo,Debian,8,4
+srv-0988,10.143.30.28,4c:8e:f6:c1:d0:22,Desarrollo,AlmaLinux,4,8
+srv-0989,172.27.157.236,aa:70:d9:de:f7:ba,Soporte,Windows Server,16,8
+srv-0990,10.103.252.70,10:34:97:b5:84:e8,Finanzas,AlmaLinux,2,4
+srv-0991,10.55.231.150,cc:5b:2f:04:5b:64,Sistemas,Rocky Linux,16,4
+srv-0992,10.195.227.61,4a:f3:72:26:5c:b7,Soporte,Debian,64,2
+srv-0993,192.168.101.252,0a:65:78:a3:32:d0,Ciberseguridad,Rocky Linux,64,16
+srv-0994,10.142.151.90,dc:97:5e:8c:33:db,Sistemas,Rocky Linux,64,2
+srv-0995,10.250.54.128,e8:1e:5f:4f:06:41,Finanzas,AlmaLinux,4,16
+srv-0996,10.137.149.106,f0:4e:5c:ae:16:08,Desarrollo,Debian,16,8
+srv-0997,10.49.34.20,bc:5d:49:fc:e3:1d,Redes,Windows Server,2,4
+srv-0998,192.168.235.128,30:96:6a:0c:58:f2,Soporte,AlmaLinux,32,4
+srv-0999,192.168.35.64,04:f1:71:1c:92:3f,Desarrollo,Rocky Linux,2,2
+srv-1000,10.3.216.182,72:cf:0a:d6:35:df,Sistemas,AlmaLinux,8,16
