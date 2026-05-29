@@ -19,14 +19,14 @@ Toolkit de automatización y análisis de redes desarrollado en Python orientado
 Este proyecto implementa un toolkit de administración de sistemas desarrollado en Python que permite automatizar tareas comunes de auditoría, monitorización y análisis de infraestructura.
 
 El sistema incluye:
-- análisis de logs SSH
-- automatización del sistema operativo
-- auditoría de dispositivos de red
-- integración con APIs de threat intelligence
-- generación de inventarios masivos
-- análisis de datos con Pandas
-- generación de informes Excel
-- testing automatizado
+- Análisis de logs SSH
+- Automatización del sistema operativo
+- Auditoría de dispositivos de red
+- Integración con APIs de threat intelligence
+- Generación de inventarios masivos
+- Análisis de datos con Pandas
+- Generación de informes Excel
+- Testing automatizado
 
 ---
 
